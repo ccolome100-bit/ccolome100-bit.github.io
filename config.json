@@ -15,7 +15,7 @@
     "slot_in_article": "",
     "slot_sidebar": "",
     "slot_bottom": "",
-    "show_placeholders_when_empty": true
+    "show_placeholders_when_empty": false
   },
 
   "amazon_affiliate_tag": "bitabit-21",
