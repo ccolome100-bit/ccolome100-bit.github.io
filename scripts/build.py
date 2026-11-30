@@ -322,7 +322,7 @@ def build_post(p, posts):
         "@context": "https://schema.org", "@type": "Article",
         "headline": p["title"], "description": p["description"],
         "datePublished": p["date"].isoformat(), "dateModified": p["updated"] or p["date"].isoformat(),
-        "author": {"@type": "Organization", "name": CFG["author"]},
+        "author": {"@type": "Person", "name": CFG["owner_legal_name"], "url": f"{BASE}/sobre-nosotros/"},
         "publisher": {"@type": "Organization", "name": CFG["site_name"]},
         "mainEntityOfPage": f"{BASE}{p['url']}", "inLanguage": CFG["language"],
         "image": f"{BASE}/og/{p['slug']}.png",
@@ -350,7 +350,7 @@ def build_post(p, posts):
     <span class="pill" style="--c:{cat['color']}">{cat['emoji']} {esc(cat['name'])}</span>
     <h1>{esc(p['title'])}</h1>
     <p class="lead">{esc(p['description'])}</p>
-    <div class="meta">Por {esc(CFG['author'])} · {fmt_date(p['date'])} · {p['minutes']} min de lectura</div>
+    <div class="meta">Por <a href="/sobre-nosotros/">{esc(CFG['owner_legal_name'])}</a> · {fmt_date(p['date'])}{(' · actualizado ' + fmt_date(dt.date.fromisoformat(str(p['updated'])))) if p.get('updated') and str(p['updated']) != p['date'].isoformat() else ''} · {p['minutes']} min de lectura</div>
     {cover(p, "cover-hero")}
     {toc}
     <div class="prose">{body}</div>
