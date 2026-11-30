@@ -2,6 +2,7 @@
 title: "Por qué mi ordenador va lento: 9 soluciones que funcionan"
 description: "Descubre por qué tu PC va lento y cómo acelerarlo gratis: programas de inicio, disco lleno, actualizaciones, virus y cuándo merece la pena un SSD o más RAM."
 date: 2026-11-11
+updated: 2026-11-30
 category: ordenador
 emoji: 💻
 tags: windows, rendimiento, pc lento, ssd, trucos
@@ -84,6 +85,28 @@ Para saber si tienes SSD: Administrador de tareas › **Rendimiento › Disco**:
 - Abre **Monitor de Actividad** (Aplicaciones › Utilidades) para ver qué consume CPU y memoria.
 - Quita apps del arranque en **Ajustes del Sistema › General › Ítems de inicio**.
 - Libera espacio en **Ajustes del Sistema › General › Almacenamiento**.
+
+## Diagnóstico rápido: qué le pasa a tu ordenador
+
+| Síntoma | Causa más probable | Solución |
+|---|---|---|
+| Tarda mucho en arrancar | Demasiados programas en el inicio o disco duro mecánico | Quita programas del inicio; cambia a SSD |
+| Va lento con muchas pestañas abiertas | Poca memoria RAM | Cierra pestañas o amplía la RAM |
+| El disco está al 100 % en el Administrador de tareas | Disco duro mecánico, actualizaciones o falta de espacio | Libera espacio; considera un SSD |
+| El ventilador suena mucho y se calienta | Polvo o un programa que consume CPU | Mira qué programa consume; limpia el polvo |
+| Va lento desde hace poco y aparecen anuncios raros | Software no deseado o malware | Análisis con Windows Defender |
+| Va lento solo en internet | El problema es la conexión, no el ordenador | Prueba la velocidad de tu wifi |
+
+## Cuándo merece la pena arreglarlo y cuándo cambiarlo
+
+- **Merece la pena mejorarlo** si tiene menos de 6–7 años: un **SSD** (unos 40–80 €) y, si se puede, ampliar a **16 GB de RAM** lo dejan como nuevo para un uso normal.
+- **Mejor cambiarlo** si tiene más de 8 años, la batería ya no aguanta, no admite Windows 11 o la reparación cuesta más de la mitad que uno nuevo.
+
+## Productos que te pueden ayudar
+
+- **SSD interno:** la mejora que más se nota en un ordenador antiguo con disco duro mecánico. [[amazon:ssd interno 1tb sata|Ver SSD internos en Amazon]]
+- **Memoria RAM:** comprueba antes el modelo que admite tu ordenador. [[amazon:memoria ram portatil 16gb ddr4|Ver memoria RAM en Amazon]]
+- **Spray de aire comprimido:** para quitar el polvo de ventiladores y rejillas. [[amazon:aire comprimido limpieza ordenador|Ver aire comprimido en Amazon]]
 
 ## Error común que debes evitar
 

@@ -2,6 +2,7 @@
 title: "Cómo saber qué ocupa espacio en tu disco duro (y liberarlo)"
 description: "Descubre qué está llenando tu disco duro en Windows y Mac con las herramientas del sistema y WinDirStat, y aprende a liberar gigas sin borrar nada importante."
 date: 2026-11-16
+updated: 2026-11-30
 category: ordenador
 emoji: 💾
 tags: disco duro, windows, mac, almacenamiento, limpieza
@@ -70,6 +71,31 @@ Para ver archivos grandes en cualquier carpeta, abre el **Finder**, pulsa **Cmd 
 ## Consejo: el espacio que conviene dejar libre
 
 Intenta mantener al menos un **15-20 % del disco libre**. Windows necesita espacio para actualizaciones, archivos temporales y la memoria virtual. Con el disco casi lleno, el ordenador va más lento y las actualizaciones pueden fallar.
+
+## Plan de limpieza en 10 minutos
+
+Sigue este orden, de lo más seguro a lo que requiere revisar:
+
+1. **Vacía la papelera.** Parece obvio, pero a veces son varios gigas.
+2. **Liberar espacio de Windows** (Configuración › Sistema › Almacenamiento › Archivos temporales): marca archivos temporales, caché de miniaturas y restos de actualizaciones.
+3. **Carpeta Descargas:** ordena por tamaño y borra instaladores y archivos que ya no necesitas.
+4. **Programas y juegos que no usas:** desinstálalos desde Configuración › Aplicaciones, ordenados por tamaño.
+5. **Vídeos y fotos:** pásalos a un disco externo o a la nube si ocupan mucho.
+6. **Activa el Sensor de almacenamiento** para que Windows haga la limpieza básica solo cada mes.
+
+## Lo que NO debes borrar
+
+| Carpeta o archivo | Por qué |
+|---|---|
+| C:\Windows y sus subcarpetas | Son archivos del sistema; borrarlos puede impedir que arranque |
+| pagefile.sys e hiberfil.sys | Los usa Windows para la memoria y la hibernación |
+| Archivos de programa (Program Files) | Desinstala desde Configuración, no borrando carpetas |
+| WinSxS | Aunque parezca enorme, Windows la gestiona; límpiala solo con la herramienta de Liberar espacio |
+
+## Productos que te pueden ayudar
+
+- **Disco duro o SSD externo:** la forma más sencilla de sacar fotos y vídeos del ordenador sin borrarlos. [[amazon:disco ssd externo 1tb usb c|Ver discos SSD externos en Amazon]]
+- **SSD interno:** si tu ordenador aún tiene disco duro mecánico, cambiarlo por un SSD es la mejora que más se nota. [[amazon:ssd interno 1tb sata|Ver SSD internos en Amazon]]
 
 ## Error común que debes evitar
 

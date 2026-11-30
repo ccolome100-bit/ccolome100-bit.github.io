@@ -2,6 +2,7 @@
 title: "Cómo hacer una captura de pantalla en Windows (5 formas)"
 description: "Todas las formas de hacer capturas de pantalla en Windows 10 y 11: Impr Pant, Windows + Mayús + S, la Herramienta Recortes, capturas con scroll y dónde se guardan."
 date: 2026-11-12
+updated: 2026-11-30
 category: ordenador
 emoji: 📸
 tags: windows, captura de pantalla, atajos de teclado, recortes
@@ -74,6 +75,24 @@ Windows no captura páginas largas por sí solo, pero los navegadores sí:
 ## Consejo: pega directamente en WhatsApp Web
 
 No hace falta guardar la captura. Haz **Windows + Mayús + S**, abre el chat en WhatsApp Web o en la app de escritorio y pulsa **Ctrl + V**. Te ahorras buscar el archivo.
+
+## Qué método usar según lo que necesites
+
+| Quiero… | Usa | Por qué |
+|---|---|---|
+| Enviar un trozo de pantalla por WhatsApp o correo | **Windows + Mayús + S** y luego **Ctrl + V** | No guarda archivos innecesarios: va directo al portapapeles |
+| Guardar muchas capturas seguidas | **Windows + Impr Pant** | Las guarda solas en Imágenes › Capturas de pantalla |
+| Capturar un menú que se cierra al pulsar una tecla | **Recortes con temporizador** de 3 o 5 segundos | Te da tiempo a abrir el menú antes de la foto |
+| Hacer una captura de una web entera | Microsoft Edge › **Captura web › Capturar página completa** | Incluye lo que queda fuera de la pantalla |
+| Grabar un vídeo de la pantalla | **Recortes › Grabar** (Windows 11) | Sin instalar ningún programa |
+| Señalar algo con una flecha o subrayado | Abre la captura en **Recortes** y usa el bolígrafo | Editas sin salir de Windows |
+
+## Si no te funciona
+
+- **No pasa nada al pulsar Impr Pant:** en muchos portátiles hay que pulsarla junto con la tecla **Fn**.
+- **Windows + Mayús + S abre la herramienta pero no guarda nada:** es normal. La captura queda en el portapapeles; pégala con **Ctrl + V** o pulsa la notificación para guardarla.
+- **No encuentras tus capturas:** abre el Explorador y ve a **Imágenes › Capturas de pantalla**.
+- **Sale una pantalla negra al capturar una película o una app del banco:** esas apps bloquean las capturas a propósito.
 
 ## Error común que debes evitar
 

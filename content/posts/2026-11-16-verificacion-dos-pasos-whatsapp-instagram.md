@@ -2,6 +2,7 @@
 title: "Cómo activar la verificación en dos pasos en WhatsApp e Instagram"
 description: "Guía paso a paso para activar la verificación en dos pasos en WhatsApp, Instagram y Facebook, qué método elegir y cómo no quedarte fuera de tu cuenta."
 date: 2026-11-16
+updated: 2026-11-30
 category: seguridad
 emoji: 🔐
 tags: verificación en dos pasos, whatsapp, instagram, facebook, seguridad
@@ -67,6 +68,28 @@ El SMS es más vulnerable porque existen estafas de duplicado de SIM y de mensaj
 ## Consejo: protege también tu correo
 
 Tu correo electrónico es la llave para recuperar todas las demás cuentas. Si alguien entra en él, puede restablecer las contraseñas de tu Instagram, Facebook y más. Activa la verificación en dos pasos en **Gmail** (myaccount.google.com › Seguridad) o en **Outlook** (account.microsoft.com › Seguridad) antes que en ninguna otra app.
+
+## Lista de comprobación: tus cuentas protegidas en 15 minutos
+
+Ve marcando a medida que lo haces. Empieza por arriba: las primeras son las más importantes, porque desde ellas se pueden recuperar las demás.
+
+- [ ] **Correo principal** (Gmail, Outlook, iCloud): verificación en dos pasos activada.
+- [ ] **WhatsApp:** PIN de seis cifras y correo de recuperación añadidos.
+- [ ] **Instagram:** app de autenticación o SMS activado y **códigos de recuperación guardados**.
+- [ ] **Facebook:** verificación en dos pasos activada.
+- [ ] **Banco:** confirma que usas la app oficial para autorizar operaciones.
+- [ ] **Amazon y tiendas donde guardas la tarjeta:** verificación en dos pasos activada.
+- [ ] **Apple ID o cuenta de Google del móvil:** protegida, porque controla tus copias y contraseñas guardadas.
+
+## Qué hacer si pierdes el móvil donde recibes los códigos
+
+| Cuenta | Cómo recuperar el acceso |
+|---|---|
+| WhatsApp | Instálalo en el móvil nuevo con tu número (pide un duplicado de SIM a tu operador) e introduce tu PIN. Si lo olvidaste, usa el correo de recuperación. |
+| Instagram | Entra con uno de los **códigos de recuperación** que guardaste al activarlo. |
+| Google o Apple | Usa otro dispositivo donde tengas la sesión abierta o el número de teléfono de respaldo. |
+
+Por eso, al activar la verificación, **guarda los códigos de recuperación fuera del móvil**: en papel en casa o en un gestor de contraseñas.
 
 ## Productos que te pueden ayudar
 

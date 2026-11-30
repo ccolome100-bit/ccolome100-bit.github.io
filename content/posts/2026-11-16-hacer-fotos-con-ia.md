@@ -2,6 +2,7 @@
 title: "Cómo hacer fotos con IA gratis: guía fácil paso a paso"
 description: "Aprende a crear imágenes y fotos con inteligencia artificial gratis usando ChatGPT, Gemini, Copilot o Canva, con ejemplos de prompts y consejos para que queden realistas."
 date: 2026-11-16
+updated: 2026-11-30
 category: ia
 emoji: 🖼️
 tags: fotos con ia, imágenes con ia, chatgpt, gemini, copilot, canva
@@ -80,6 +81,25 @@ Muchas de estas herramientas también permiten **subir una foto tuya** y pedir c
 ## Consejo: el texto dentro de la imagen
 
 Si quieres que la imagen lleve texto (un cartel, una felicitación), escríbelo **entre comillas** en tu petición: «con el texto "Feliz cumpleaños, Ana"». Aun así, revisa la ortografía: a veces la IA se equivoca con las letras. Si falla, crea la imagen sin texto y añádelo después con Canva.
+
+## Plantilla de prompt para copiar y rellenar
+
+Copia esta estructura y cambia lo que está entre corchetes:
+
+> Crea una imagen de **[qué aparece]**, **[dónde y cuándo]**, en estilo **[foto realista / acuarela / dibujo animado / ilustración plana]**, con colores **[cálidos / pastel / blanco y negro]**, encuadre **[primer plano / plano general]** y formato **[cuadrado / vertical para el móvil / horizontal]**.
+
+**Ejemplo rellenado:** «Crea una imagen de un gato naranja leyendo un libro, en una biblioteca antigua al atardecer, en estilo acuarela, con colores cálidos, primer plano y formato vertical para el móvil».
+
+## Si la imagen no sale como quieres
+
+| Problema | Qué pedirle a la IA |
+|---|---|
+| Las manos o los dedos salen raros | «Esconde las manos» o «que las manos estén en los bolsillos» |
+| El texto sale con letras inventadas | Pide la imagen **sin texto** y añádelo después en Canva |
+| No se parece a lo que imaginabas | Describe el estilo con referencias: «como una foto de móvil», «como un libro infantil» |
+| Sale demasiado recargada | Añade «fondo sencillo» o «estilo minimalista» |
+| Las caras de tu foto cambian | «Mantén las caras exactamente como en la foto original» |
+| Quieres otra versión parecida | «Haz otra versión igual pero con [cambio concreto]» |
 
 ## Error común que debes evitar
 

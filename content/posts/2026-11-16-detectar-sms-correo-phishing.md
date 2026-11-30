@@ -2,6 +2,7 @@
 title: "Cómo detectar un SMS o correo falso (phishing) en 10 segundos"
 description: "Las señales para reconocer SMS, correos y mensajes falsos de bancos, Correos, Hacienda o paquetería, qué hacer si has pulsado el enlace y cómo denunciarlo."
 date: 2026-11-16
+updated: 2026-11-30
 category: seguridad
 emoji: 🎣
 tags: phishing, smishing, estafas, seguridad, sms falsos
@@ -63,6 +64,32 @@ Ojo: los estafadores pueden hacer que el SMS aparezca **dentro de la conversaci�
 - **Android:** en Mensajes de Google, activa la **protección contra spam** (Ajustes › Protección contra spam).
 - **iPhone:** activa **Filtrar remitentes desconocidos** en Ajustes › Apps › Mensajes.
 - Usa la **verificación en dos pasos** en tus cuentas importantes; así, aunque te roben la contraseña, no podrán entrar. Tienes la guía en [cómo activar la verificación en dos pasos](/verificacion-dos-pasos-whatsapp-instagram/).
+
+## Ponte a prueba: ¿estafa o mensaje real?
+
+Estos cinco mensajes son ejemplos inventados, pero copian los trucos que más se ven. Intenta decidir antes de leer la respuesta.
+
+1. **«CORREOS: Su envío no ha podido ser entregado por falta de franqueo (1,79 €). Abone aquí: correos-envio-es.info»**
+   → **Estafa.** Pide un pago pequeño y urgente, y la web no es correos.es.
+2. **«Tu código de verificación de WhatsApp es 482-193. No lo compartas con nadie.»** (sin que tú lo hayas pedido)
+   → **Real, pero peligroso:** alguien está intentando registrar tu número. No reenvíes nunca ese código, aunque te lo pida un contacto.
+3. **«Hola mamá, este es mi número nuevo, guárdalo. ¿Puedes hacerme un bizum? Te lo explico luego.»**
+   → **Estafa del hijo en apuros.** Llama al número de siempre antes de mandar nada.
+4. **«Banco: hemos bloqueado un pago de 649 € en Amazon. Si no lo reconoces, llama al 900 xxx xxx.»**
+   → **Muy probable estafa.** El teléfono del mensaje lleva a los estafadores. Llama al número que aparece en tu tarjeta o en la app.
+5. **Notificación dentro de la app oficial de tu banco avisándote de una compra con tarjeta.**
+   → **Normalmente real:** llega por la app, no por SMS con enlace, y no te pide claves.
+
+## Si te pasa esto, haz esto
+
+| Situación | Qué hacer ahora mismo |
+|---|---|
+| Has recibido el mensaje pero no has hecho nada | Bórralo y bloquea el número |
+| Has abierto el enlace sin escribir nada | Cierra la página; no suele pasar nada |
+| Has escrito tu contraseña | Cámbiala en la web oficial y activa la verificación en dos pasos |
+| Has dado datos de la tarjeta | Llama a tu banco para bloquearla |
+| Te han llamado haciéndose pasar por el banco | Cuelga y llama tú al número oficial |
+| Has perdido dinero | Banco + denuncia en la policía con capturas del mensaje |
 
 ## Error común que debes evitar
 

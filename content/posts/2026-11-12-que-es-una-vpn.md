@@ -2,6 +2,7 @@
 title: "Qué es una VPN y si de verdad la necesitas"
 description: "Explicamos qué es una VPN, para qué sirve y para qué no, cuándo merece la pena usarla, los riesgos de las VPN gratis y cómo elegir una sin caer en exageraciones."
 date: 2026-11-12
+updated: 2026-11-30
 category: seguridad
 emoji: 🛡️
 tags: vpn, privacidad, wifi público, seguridad
@@ -71,6 +72,24 @@ Algunas herramientas que quizá ya tienes:
 ## Cómo activarla en el móvil
 
 Casi todas funcionan igual: descargas la app oficial, inicias sesión y pulsas **Conectar**. Cuando está activa, verás el icono **VPN** en la barra superior del móvil. En iPhone puedes gestionarla en **Ajustes › General › VPN y gestión de dispositivos**; en Android, en **Ajustes › Conexiones › Más ajustes › VPN** (la ruta varía según el fabricante).
+
+## Situaciones reales: ¿la necesitas?
+
+| Situación | ¿VPN? | Por qué |
+|---|---|---|
+| Consultas el banco en el wifi del aeropuerto o de un hotel | **Recomendable** | Cifra tu conexión en una red que no controlas |
+| Usas internet en casa con tu wifi | **No hace falta** | Tu red ya es privada y las webs importantes usan HTTPS |
+| Quieres ver el catálogo de otro país en una plataforma | **Depende** | Puede funcionar, pero algunas plataformas lo prohíben en sus condiciones |
+| Quieres que nadie te rastree en internet | **No basta** | Las webs te siguen igual con cookies e inicios de sesión |
+| Teletrabajas y tu empresa te da una | **Sí, la suya** | Sirve para acceder a los sistemas internos de la empresa |
+| Quieres protegerte de virus o estafas | **No** | Para eso necesitas antivirus, actualizaciones y sentido común |
+
+## Cómo saber si tu VPN funciona
+
+1. **Antes de conectarla**, busca en Google «cuál es mi IP» y apunta el país y la dirección.
+2. **Conecta la VPN** y repite la búsqueda.
+3. Si **la IP y el país han cambiado**, está funcionando.
+4. Si va muy lenta, prueba un servidor más cercano a donde estás.
 
 ## Error común que debes evitar
 

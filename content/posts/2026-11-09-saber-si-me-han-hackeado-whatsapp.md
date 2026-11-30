@@ -2,6 +2,7 @@
 title: "Cómo saber si te han hackeado el WhatsApp (y qué hacer)"
 description: "Las señales que indican que alguien ha entrado en tu WhatsApp, cómo comprobar los dispositivos vinculados y los pasos para recuperar y blindar tu cuenta."
 date: 2026-11-09
+updated: 2026-11-30
 category: seguridad
 emoji: 🔒
 tags: whatsapp, seguridad, hackeo, privacidad, verificación en dos pasos
@@ -68,6 +69,26 @@ Si el intruso ha escrito a otras personas, publica un estado o envía un mensaje
 | WhatsApp Web | Escanean tu QR con el móvil desbloqueado | Bloqueo de pantalla y revisar vinculados |
 | Phishing | Enlace falso que pide tus datos | No toques enlaces sospechosos |
 | Buzón de voz | Recuperan el código por llamada a tu buzón | Pon PIN a tu buzón de voz |
+
+## Comprobación rápida en 2 minutos
+
+Hazlo ahora aunque no notes nada raro:
+
+1. **Ajustes › Dispositivos vinculados:** ¿reconoces todos los ordenadores y tablets? Cierra la sesión de los que no.
+2. **Ajustes › Cuenta › Verificación en dos pasos:** ¿está activada? Si no, actívala con un PIN que no uses en otro sitio.
+3. **Ajustes › Privacidad:** revisa quién ve tu foto, tu estado y quién puede añadirte a grupos.
+4. **Tus chats:** ¿hay mensajes enviados que no escribiste tú o conversaciones archivadas que no recuerdas?
+5. **Correo de recuperación:** comprueba en **Ajustes › Cuenta** que tienes uno añadido.
+
+## ¿Hackeo o simple confusión?
+
+| Lo que ves | Qué suele significar |
+|---|---|
+| Un aviso de «código de seguridad cambiado» de un contacto | Casi siempre ha cambiado de móvil o reinstalado WhatsApp. No es un hackeo. |
+| Te llega un código de 6 cifras que no has pedido | Alguien intenta registrar tu número. No lo compartas y activa la verificación en dos pasos. |
+| Tu WhatsApp se cierra y te pide verificar el número | Alguien lo ha registrado en otro móvil: recupéralo ya con tu número. |
+| Un contacto te pide un código «que te ha llegado por error» | Es la estafa más común para robar cuentas. No lo envíes nunca. |
+| Aparece un ordenador desconocido en dispositivos vinculados | Alguien ha leído tus chats: cierra esa sesión enseguida. |
 
 ## Error común que debes evitar
 

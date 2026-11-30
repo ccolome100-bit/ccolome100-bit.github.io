@@ -2,6 +2,7 @@
 title: "Por qué mi móvil gasta datos aunque esté conectado al wifi"
 description: "Tu móvil puede consumir datos móviles aunque tengas wifi por el asistente de wifi, una conexión lenta o apps en segundo plano. Así lo detectas y lo evitas."
 date: 2026-11-16
+updated: 2026-11-30
 category: movil
 emoji: 📶
 tags: datos móviles, wifi, android, iphone, ahorro de datos
@@ -70,6 +71,28 @@ Puedes activarlo de forma permanente si tu tarifa tiene pocos gigas.
 ## Consejo: pon un límite de datos
 
 En Android puedes fijar un **aviso y un límite de datos** mensual en Ajustes › Uso de datos › **Ciclo de facturación**. El móvil te avisará cuando te acerques al límite de tu tarifa y puede cortar los datos al alcanzarlo.
+
+## Diagnóstico en 3 minutos
+
+Responde en orden y para en cuanto encuentres el problema:
+
+1. **¿El icono del wifi tiene un signo de exclamación o una «x»?** El wifi está conectado pero sin internet: el móvil tira de datos. Reinicia el router.
+2. **¿Está activado «Asistente de wifi» (iPhone) o «Cambiar a datos móviles automáticamente» (Android)?** Desactívalo: es la causa más habitual.
+3. **¿El consumo empezó tras instalar una app?** Mira en el uso de datos si esa app aparece arriba del todo.
+4. **¿Pasa solo en una habitación de casa?** La señal llega débil allí y el móvil cambia a datos: necesitas mejorar la cobertura wifi.
+5. **¿Pasa justo al salir de casa?** Es normal: en cuanto pierdes el wifi, el móvil usa datos.
+
+## Cuánto gasta cada cosa (orientativo)
+
+| Uso | Datos aproximados por hora |
+|---|---|
+| WhatsApp (solo texto) | Muy poco, unos pocos MB |
+| Redes sociales con fotos | 100–300 MB |
+| Música en streaming | 50–150 MB |
+| Videollamada | 300–800 MB |
+| Vídeo en calidad HD | 1–3 GB |
+
+Así puedes ver si tu consumo encaja con lo que haces o hay algo funcionando a escondidas.
 
 ## Error común que debes evitar
 
