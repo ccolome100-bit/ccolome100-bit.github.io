@@ -113,6 +113,14 @@
   [
    "auriculares",
    "black-friday-auriculares-inalambricos"
+  ],
+  [
+   "padres o abuelos",
+   "regalos-tecnologicos-personas-mayores"
+  ],
+  [
+   "niños",
+   "control-parental-movil-tablet"
   ]
  ],
  "copia-seguridad-movil": [
@@ -167,6 +175,10 @@
   [
    "Google Fotos",
    "recuperar-fotos-borradas-movil"
+  ],
+  [
+   "Canva",
+   "editor-fotos-online-gratis"
   ]
  ],
  "black-friday-auriculares-inalambricos": [
@@ -245,6 +257,10 @@
   [
    "Gemini",
    "gemini-o-chatgpt"
+  ],
+  [
+   "felicitaciones",
+   "felicitaciones-navidad-con-ia"
   ]
  ],
  "recuperar-fotos-borradas-movil": [
@@ -291,6 +307,10 @@
   [
    "conexión wifi",
    "wifi-lento-repetidor-mesh-plc"
+  ],
+  [
+   "Cyber Monday",
+   "cyber-monday-tecnologia"
   ]
  ],
  "captura-pantalla-windows": [
@@ -363,6 +383,94 @@
   [
    "disco duro",
    "que-ocupa-espacio-disco-duro"
+  ]
+ ],
+ "cyber-monday-tecnologia": [
+  [
+   "guía de dispositivos de Amazon",
+   "black-friday-dispositivos-amazon"
+  ],
+  [
+   "Auriculares inalámbricos",
+   "black-friday-auriculares-inalambricos"
+  ],
+  [
+   "elegir móvil",
+   "black-friday-que-movil-comprar"
+  ],
+  [
+   "copias de seguridad",
+   "copia-seguridad-movil"
+  ],
+  [
+   "cámaras wifi",
+   "camaras-vigilancia-wifi-seguras"
+  ]
+ ],
+ "felicitaciones-navidad-con-ia": [
+  [
+   "guía de prompts para ChatGPT",
+   "prompts-chatgpt"
+  ],
+  [
+   "Canva",
+   "editor-fotos-online-gratis"
+  ],
+  [
+   "crear vídeos con IA",
+   "crear-videos-con-ia"
+  ],
+  [
+   "Gemini",
+   "gemini-o-chatgpt"
+  ]
+ ],
+ "editor-fotos-online-gratis": [
+  [
+   "mejores apps para editar fotos gratis",
+   "apps-editar-fotos-movil"
+  ],
+  [
+   "Photoshop",
+   "alternativas-gratis-photoshop"
+  ],
+  [
+   "Google Fotos",
+   "recuperar-fotos-borradas-movil"
+  ]
+ ],
+ "regalos-tecnologicos-personas-mayores": [
+  [
+   "Echo",
+   "black-friday-dispositivos-amazon"
+  ],
+  [
+   "WhatsApp",
+   "whatsapp-varios-dispositivos"
+  ],
+  [
+   "localizador",
+   "black-friday-regalos-tecnologicos-menos-50"
+  ],
+  [
+   "reloj",
+   "como-elegir-smartwatch"
+  ]
+ ],
+ "como-elegir-smartwatch": [
+  [
+   "detección de caídas",
+   "regalos-tecnologicos-personas-mayores"
+  ]
+ ],
+ "control-parental-movil-tablet": [
+  [
+   "ubicación",
+   "encontrar-movil-perdido"
+  ],
+  [
+   "WhatsApp",
+   "iconos-whatsapp-significado"
   ]
  ]
 }
