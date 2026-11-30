@@ -424,12 +424,15 @@ def static_page(slug, title, body_html):
 def build_legal():
     n, mail, owner = esc(CFG["site_name"]), esc(CFG["contact_email"]), esc(CFG["owner_legal_name"])
     static_page("sobre-nosotros", "Sobre nosotros", f"""
-<p><strong>{n}</strong> nace con una idea sencilla: que cualquier persona pueda resolver sus problemas tecnológicos del día a día sin tener que entender jerga técnica.</p>
-<p>Publicamos guías paso a paso sobre móviles, ordenadores, inteligencia artificial, seguridad digital y aplicaciones. Cada artículo se prueba y se revisa antes de publicarse, y lo actualizamos cuando cambian las apps o los sistemas.</p>
-<h2>Cómo trabajamos</h2>
-<ul><li>Usamos herramientas de IA para investigar y redactar borradores, y una persona del equipo revisa, comprueba y edita cada guía.</li>
-<li>Si encuentras un error o algo ha cambiado, escríbenos y lo corregimos.</li>
-<li>Nos financiamos con publicidad y enlaces de afiliado, que nunca influyen en nuestras recomendaciones.</li></ul>
+<p>Hola, soy <strong>{owner}</strong> y estoy detrás de <strong>{n}</strong>. Vivo en <strong>Andorra</strong> y trabajo en el <strong>ámbito educativo</strong>, donde cada día veo las mismas dudas: «¿por qué mi móvil va lento?», «¿esto que me ha llegado es una estafa?», «¿cómo uso ChatGPT para esto?». Este blog nace para responderlas en lenguaje claro, sin tecnicismos y paso a paso.</p>
+<h2>Cómo preparo cada guía</h2>
+<ul><li>Investigo cada tema en fuentes oficiales (ayuda de Google, Apple, Microsoft, WhatsApp…) y compruebo que los pasos funcionan en las versiones actuales.</li>
+<li>Uso herramientas de inteligencia artificial para ayudarme a investigar y redactar, pero <strong>reviso y edito personalmente cada artículo</strong> antes de publicarlo.</li>
+<li>Cuando una app o un sistema cambia, actualizo la guía. Si ves un error, escríbeme y lo corrijo.</li></ul>
+<h2>¿Quién es Bit?</h2>
+<p>Bit es el extraterrestre que hace de mascota del blog: un visitante que estudia la tecnología de los humanos para explicártela fácil. La personalidad es suya; los contenidos, míos.</p>
+<h2>Cómo se financia</h2>
+<p>Con publicidad y con enlaces de afiliado de Amazon: si compras desde ellos, recibo una pequeña comisión sin que te cueste nada más. Solo recomiendo productos que encajan con lo que explica cada guía.</p>
 <p>Contacto: <a href="mailto:{mail}">{mail}</a></p>""")
     static_page("contacto", "Contacto", f"""
 <p>¿Tienes una duda, una sugerencia de artículo o has visto un error? Nos encanta leerte.</p>
