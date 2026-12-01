@@ -1,16 +1,17 @@
 ---
-title: "Cómo elegir un portátil sin equivocarte (guía para Black Friday)"
-description: "Qué mirar al comprar un portátil: procesador, RAM, disco, pantalla y batería explicados fácil, cuánto gastar según el uso y cómo saber si una oferta de Black Friday es buena."
+title: "Cómo elegir un portátil sin equivocarte: guía fácil para comprar o regalar"
+description: "Qué mirar al comprar un portátil: procesador, RAM, disco, pantalla y batería explicados fácil, cuánto gastar según el uso y cómo saber si una oferta es buena de verdad (Navidad y rebajas)."
 date: 2026-11-24
+updated: 2026-12-01
 category: ordenador
 emoji: 💻
-tags: portátil, comprar ordenador, black friday, ram, ssd
+tags: portátil, comprar ordenador, regalos navidad, ram, ssd
 slug: como-elegir-portatil
 ---
 
 Para acertar con un portátil fíjate sobre todo en tres cosas: **16 GB de memoria RAM**, un **disco SSD de al menos 512 GB** y una **buena pantalla**. Si cumple eso y el procesador es de los últimos años, irá bien para casi cualquier uso normal durante mucho tiempo. Lo demás depende de para qué lo quieras.
 
-El Black Friday de 2026 es el **viernes 27 de noviembre** y el Cyber Monday el **lunes 30**, aunque muchas tiendas adelantan las ofertas toda la semana. Esta guía te ayuda a distinguir una ganga de un portátil que te va a dar problemas.
+Tanto si lo compras para ti como si es un regalo de Navidad, o si esperas a las rebajas de enero, esta guía te ayuda a distinguir una ganga de un portátil que te va a dar problemas.
 
 ## Primero: ¿para qué lo vas a usar?
 
@@ -60,7 +61,7 @@ Comprueba que tenga al menos un **USB-C que permita cargar el portátil**, algú
 - **Mac:** muy buena batería, pantalla y durabilidad, pero más caro y algunos programas no existen para Mac.
 - **Chromebook:** barato y sencillo, perfecto si todo lo haces en el navegador. No sirve si necesitas programas de Windows.
 
-## Cómo saber si una oferta de Black Friday es buena
+## Cómo saber si una oferta es buena
 
 1. **Mira el historial de precios** con extensiones o webs comparadoras. Muchos «descuentos» parten de un precio inflado unos días antes.
 2. **Compara el modelo exacto.** Un mismo nombre comercial puede tener versiones con menos RAM o peor pantalla. Fíjate en la referencia completa.
@@ -81,8 +82,8 @@ Elegir solo por el procesador o por el precio. Un portátil con un gran procesad
 
 ## Preguntas frecuentes
 
-### ¿Merece la pena comprar un portátil en Black Friday?
-Sí, si ya sabes qué modelo quieres y compruebas que el precio ha bajado de verdad. Es mala idea comprar con prisa algo que no necesitas solo por el descuento.
+### ¿Es mejor comprarlo ahora o en las rebajas de enero?
+Si es para regalar, cómpralo con margen antes de Navidad o Reyes. Si es para ti y no te corre prisa, en las rebajas de enero suelen bajar muchos modelos del año anterior. En cualquier caso, merece la pena solo si ya sabes qué modelo quieres y compruebas que el precio ha bajado de verdad. Es mala idea comprar con prisa algo que no necesitas solo por el descuento.
 
 ### ¿8 GB de RAM son suficientes?
 Para un uso muy básico, sí. Pero en 2026, con navegadores y videollamadas, 16 GB te darán varios años más de uso sin que se note lento.

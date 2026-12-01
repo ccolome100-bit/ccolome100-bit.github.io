@@ -1,17 +1,26 @@
 ---
-title: "Cyber Monday 2026: qué tecnología merece la pena comprar (y qué no)"
-description: "Guía rápida para el Cyber Monday 2026: qué productos tecnológicos suelen tener las mejores ofertas, cuáles conviene esperar y cómo saber en dos minutos si un descuento es real."
+title: "Después del Cyber Monday: qué tecnología comprar ya y qué esperar a las rebajas"
+description: "Ya pasaron el Black Friday y el Cyber Monday: qué tecnología merece la pena comprar ahora para Navidad, qué conviene esperar a las rebajas de enero y cómo saber en dos minutos si un descuento es real."
 date: 2026-11-29
 updated: 2026-12-01
 category: apps
 emoji: 🛒
-tags: cyber monday, black friday, ofertas, comprar tecnología, amazon
+tags: cyber monday, rebajas de enero, ofertas navidad, comprar tecnología, amazon
 slug: cyber-monday-tecnologia
 ---
 
-> **Actualizado el 1 de diciembre de 2026:** la Semana de Black Friday de Amazon terminó el 30 de noviembre (Cyber Monday) y la mayoría de descuentos ya no están activos. Los consejos para elegir siguen sirviendo para los regalos de Navidad o para las rebajas de enero: añade lo que te interese a tu lista de deseos y mira el historial de precios antes de comprar.
+> **Guía actualizada para Navidad:** el Black Friday y el Cyber Monday ya han terminado, pero estos consejos te sirven para acertar con los regalos de Navidad y Reyes y para las rebajas de enero. Si es un regalo, pídelo con al menos una semana de margen.
 
-El Cyber Monday de 2026 fue el **lunes 30 de noviembre**, la última gran oportunidad de la temporada de ofertas: en Amazon, la Semana de Black Friday terminó ese mismo día a las 23:59. Si te quedaste con algo pendiente, lo que aquí explicamos te sirve también para las ofertas de Navidad y las rebajas de enero. Pero no todo lo que tiene un cartel de «oferta» lo es: aquí tienes **qué merece la pena comprar, qué es mejor esperar y cómo comprobar un descuento en dos minutos**.
+El Cyber Monday de 2026 fue el **lunes 30 de noviembre** y con él terminó la Semana de Black Friday de Amazon. Si te quedaste con algo pendiente, todavía quedan dos momentos para comprar con descuento: **las ofertas puntuales antes de Navidad** y **las rebajas de enero**. Pero no todo lo que tiene un cartel de «oferta» lo es: aquí tienes **qué merece la pena comprar, qué es mejor esperar y cómo comprobar un descuento en dos minutos**.
+
+## ¿Compro ahora o espero a enero?
+
+| Si lo quieres… | Mejor momento | Por qué |
+|---|---|---|
+| Para regalar en Navidad o Reyes | **Ahora**, con margen de envío | En enero ya no llega a tiempo y la diferencia de precio suele ser pequeña |
+| Para ti y no te corre prisa | **Rebajas de enero** | Muchos productos vuelven a bajar, sobre todo móviles y portátiles del año anterior |
+| Un producto que se agotó en Black Friday | **Lista de deseos con aviso** | Amazon te avisa si vuelve a bajar |
+| Un modelo que acaba de salir | **Esperar** | Los lanzamientos recientes casi nunca tienen descuentos reales |
 
 ## Qué suele tener las mejores ofertas
 
@@ -68,8 +77,11 @@ El lunes 30 de noviembre de 2026, justo después del Black Friday (27 de noviemb
 ### ¿Es mejor el Black Friday o el Cyber Monday?
 Suelen tener ofertas parecidas. El Cyber Monday es una buena segunda oportunidad para lo que se agotó o no te dio tiempo a mirar.
 
+### ¿Cuándo empiezan las rebajas de enero?
+Suelen empezar el 7 de enero, justo después de Reyes, aunque algunas tiendas online las adelantan unos días.
+
 ### ¿Las ofertas del Cyber Monday son solo online?
 Nació como un día de ofertas online, pero hoy muchas tiendas físicas también participan.
 
-### ¿Puedo devolver lo que compre en el Cyber Monday?
+### ¿Puedo devolver lo que compre ahora si es un regalo?
 Sí. En la Unión Europea tienes al menos 14 días para devolver compras online, y en Amazon la mayoría de productos comprados en estas fechas se pueden devolver hasta el 6 de febrero.

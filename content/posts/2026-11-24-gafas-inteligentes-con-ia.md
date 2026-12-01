@@ -34,7 +34,7 @@ La mayoría **no tienen pantalla**: todo funciona con la voz y con un botón o z
 
 ## Qué modelos hay y cuánto cuestan en España
 
-Los precios cambian a menudo (y más en Black Friday), así que tómalos como referencia:
+Los precios cambian a menudo (y más en fechas de ofertas como Navidad o las rebajas), así que tómalos como referencia:
 
 | Modelo | Qué destaca | Precio de partida aproximado |
 |---|---|---|
