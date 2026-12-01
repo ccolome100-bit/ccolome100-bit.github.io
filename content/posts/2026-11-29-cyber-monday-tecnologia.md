@@ -2,18 +2,21 @@
 title: "Cyber Monday 2026: qué tecnología merece la pena comprar (y qué no)"
 description: "Guía rápida para el Cyber Monday 2026: qué productos tecnológicos suelen tener las mejores ofertas, cuáles conviene esperar y cómo saber en dos minutos si un descuento es real."
 date: 2026-11-29
+updated: 2026-12-01
 category: apps
 emoji: 🛒
 tags: cyber monday, black friday, ofertas, comprar tecnología, amazon
 slug: cyber-monday-tecnologia
 ---
 
-El Cyber Monday de 2026 es el **lunes 30 de noviembre** y es la última gran oportunidad de la temporada de ofertas: en Amazon, la Semana de Black Friday termina ese mismo día a las 23:59. Si te quedaste con algo pendiente, este es el momento. Pero no todo lo que tiene un cartel de «oferta» lo es: aquí tienes **qué merece la pena comprar, qué es mejor esperar y cómo comprobar un descuento en dos minutos**.
+> **Actualizado el 1 de diciembre de 2026:** la Semana de Black Friday de Amazon terminó el 30 de noviembre (Cyber Monday) y la mayoría de descuentos ya no están activos. Los consejos para elegir siguen sirviendo para los regalos de Navidad o para las rebajas de enero: añade lo que te interese a tu lista de deseos y mira el historial de precios antes de comprar.
+
+El Cyber Monday de 2026 fue el **lunes 30 de noviembre**, la última gran oportunidad de la temporada de ofertas: en Amazon, la Semana de Black Friday terminó ese mismo día a las 23:59. Si te quedaste con algo pendiente, lo que aquí explicamos te sirve también para las ofertas de Navidad y las rebajas de enero. Pero no todo lo que tiene un cartel de «oferta» lo es: aquí tienes **qué merece la pena comprar, qué es mejor esperar y cómo comprobar un descuento en dos minutos**.
 
 ## Qué suele tener las mejores ofertas
 
 ### 1. Dispositivos de Amazon
-Kindle, Echo y Fire TV son, año tras año, de lo que más baja en estas fechas. Si quieres un lector de libros, un altavoz con Alexa o convertir tu tele en inteligente, es el mejor momento. Lo explicamos con detalle en nuestra guía de dispositivos de Amazon.
+Kindle, Echo y Fire TV son, año tras año, de lo que más baja en estas fechas. Si quieres un lector de libros, un altavoz con Alexa o convertir tu tele en inteligente, espera a una de estas fechas. Lo explicamos con detalle en nuestra guía de dispositivos de Amazon.
 
 ### 2. Auriculares inalámbricos
 Los modelos del año pasado (y muchos del actual) bajan bastante. Elige unos que encajen con tu móvil: AirPods para iPhone, Galaxy Buds para Samsung o una marca neutral (Sony, Nothing, Xiaomi, Soundcore) para cualquiera.
@@ -59,7 +62,7 @@ Comprar con prisa porque «se acaba la oferta». Muchas ofertas se repiten en la
 
 ## Preguntas frecuentes
 
-### ¿Cuándo es el Cyber Monday 2026?
+### ¿Cuándo fue el Cyber Monday 2026?
 El lunes 30 de noviembre de 2026, justo después del Black Friday (27 de noviembre).
 
 ### ¿Es mejor el Black Friday o el Cyber Monday?

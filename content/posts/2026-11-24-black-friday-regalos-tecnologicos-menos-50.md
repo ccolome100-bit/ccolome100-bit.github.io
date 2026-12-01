@@ -2,13 +2,16 @@
 title: "Regalos tecnológicos de menos de 50 € que merecen la pena en Black Friday"
 description: "Ideas de regalos tecnológicos útiles y baratos para aprovechar el Black Friday: baterías externas, localizadores, bombillas inteligentes, Fire TV, pendrives y más, todo por menos de 50 €."
 date: 2026-11-24
+updated: 2026-12-01
 category: apps
 emoji: 🎁
 tags: black friday, regalos, gadgets, regalos baratos, navidad
 slug: black-friday-regalos-tecnologicos-menos-50
 ---
 
-No hace falta gastar mucho para hacer un regalo tecnológico que se use a diario. En Black Friday, muchos **gadgets útiles bajan de los 50 €**, y es el momento perfecto para adelantar los regalos de Navidad. Aquí tienes ideas que gustan a casi todo el mundo, con lo que debes mirar al comprar cada una.
+> **Actualizado el 1 de diciembre de 2026:** la Semana de Black Friday de Amazon terminó el 30 de noviembre (Cyber Monday) y la mayoría de descuentos ya no están activos. Los consejos para elegir siguen sirviendo para los regalos de Navidad o para las rebajas de enero: añade lo que te interese a tu lista de deseos y mira el historial de precios antes de comprar.
+
+No hace falta gastar mucho para hacer un regalo tecnológico que se use a diario. Muchos **gadgets útiles cuestan menos de 50 €** (y en fechas de ofertas bajan todavía más), así que son perfectos para los regalos de Navidad. Aquí tienes ideas que gustan a casi todo el mundo, con lo que debes mirar al comprar cada una.
 
 ## 1. Batería externa (power bank)
 
@@ -20,7 +23,7 @@ El regalo más práctico para cualquiera que use mucho el móvil. Una de **10.00
 
 Se engancha a las llaves, la cartera o la maleta y te dice dónde están desde el móvil. Ideal para despistados y viajeros.
 
-**Fíjate en:** que sea compatible con el móvil de quien lo recibe: los **AirTag** funcionan con iPhone, y para Android hay localizadores compatibles con la red de **Google**.
+**Fíjate en:** que sea compatible con el móvil de quien lo recibe: los **AirTag** (ya van por la 2.ª generación) funcionan con iPhone, y para Android hay localizadores compatibles con la red de **Google**.
 
 ## 3. Fire TV Stick
 
@@ -64,7 +67,7 @@ Para quien trabaja o estudia con portátil o tablet. Un buen ratón hace los dí
 
 **Fíjate en:** que sea silencioso si se usa en biblioteca u oficina, y que tenga batería recargable.
 
-## Cómo aprovechar bien el Black Friday para regalar
+## Cómo aprovechar bien las ofertas para regalar
 
 - **Haz la lista antes.** Así evitas comprar por impulso.
 - **Compara el precio final**, no el porcentaje de descuento.
@@ -91,7 +94,7 @@ Una batería externa o un localizador: los usa casi todo el mundo y son útiles 
 ### ¿Qué regalar a alguien mayor que no es muy tecnológico?
 Un Fire TV Stick para la tele, un altavoz con Alexa para escuchar la radio con la voz o bombillas inteligentes para no tener que levantarse a apagar la luz.
 
-### ¿Puedo devolver un regalo comprado en Black Friday?
+### ¿Puedo devolver un regalo comprado en estas fechas?
 En Amazon, la mayoría de productos comprados entre el 1 de noviembre y el 6 de enero se pueden devolver hasta el 6 de febrero. En otras tiendas, revisa su política de devoluciones.
 
 ### ¿Qué regalar a un estudiante?

@@ -2,13 +2,16 @@
 title: "Qué móvil comprar en Black Friday 2026 según tu presupuesto"
 description: "Cómo elegir móvil en Black Friday sin equivocarte: qué mirar, qué modelos merecen la pena por menos de 300 €, de gama media y de gama alta, y cómo detectar una falsa oferta."
 date: 2026-11-24
+updated: 2026-12-01
 category: movil
 emoji: 📱
 tags: black friday, móviles, comprar móvil, android, iphone, gama media
 slug: black-friday-que-movil-comprar
 ---
 
-Black Friday es uno de los mejores momentos del año para cambiar de móvil, sobre todo si compras **el modelo del año pasado**: suele bajar mucho y sigue siendo excelente. Antes de mirar ofertas, decide tu presupuesto y qué es lo que más te importa (cámara, batería o que dure muchos años) y elige en función de eso, no del porcentaje de descuento.
+> **Actualizado el 1 de diciembre de 2026:** la Semana de Black Friday de Amazon terminó el 30 de noviembre (Cyber Monday) y la mayoría de descuentos ya no están activos. Los consejos para elegir siguen sirviendo para los regalos de Navidad o para las rebajas de enero: añade lo que te interese a tu lista de deseos y mira el historial de precios antes de comprar.
+
+Black Friday y las rebajas de enero son de los mejores momentos del año para cambiar de móvil, sobre todo si compras **el modelo del año pasado**: suele bajar mucho y sigue siendo excelente. Antes de mirar ofertas, decide tu presupuesto y qué es lo que más te importa (cámara, batería o que dure muchos años) y elige en función de eso, no del porcentaje de descuento.
 
 ## Lo que más importa al elegir móvil
 
@@ -24,7 +27,7 @@ Black Friday es uno de los mejores momentos del año para cambiar de móvil, sob
 La gama de entrada ha mejorado muchísimo. En este precio encontrarás modelos como los **Redmi Note** de Xiaomi, los **Galaxy A** de Samsung o la gama **Nothing Phone (a)** y **CMF**. Prioriza batería y años de actualizaciones sobre la cámara.
 
 ### Entre 300 y 600 €: el punto ideal
-Es donde más se nota el Black Friday. Aquí entran móviles como el **Google Pixel 10a**, con una de las mejores cámaras de su precio y muchos años de actualizaciones, o los **POCO F7**, con muchísima potencia y gran batería por su precio. Muchos modelos de gama alta del año anterior también caen en este rango con las ofertas.
+Es donde más se notan las ofertas. Aquí entran móviles como el **Google Pixel 10a**, con una de las mejores cámaras de su precio y muchos años de actualizaciones, o los **POCO** de Xiaomi (como el **POCO X8 Pro**), con muchísima potencia y gran batería por su precio. Muchos modelos de gama alta del año anterior también caen en este rango con las ofertas.
 
 ### Gama alta (más de 600 €)
 Si quieres lo mejor en cámara y potencia: el **iPhone** más reciente, los **Samsung Galaxy S26** o los **Google Pixel 10**. Son los que más descuento en euros suelen tener en estas fechas, aunque el porcentaje parezca pequeño.
@@ -52,8 +55,8 @@ Comprar un móvil nuevo de una marca poco conocida solo porque tiene muchas espe
 
 ## Preguntas frecuentes
 
-### ¿Es mejor comprar el móvil en Black Friday o esperar a las rebajas?
-Black Friday suele tener los mejores precios del año en móviles, sobre todo en los modelos del año anterior. Si ya sabes cuál quieres, es buen momento.
+### ¿Si me perdí el Black Friday, me espero a las rebajas?
+Black Friday suele tener los mejores precios del año en móviles, pero en las rebajas de enero muchos modelos vuelven a bajar, sobre todo los del año anterior. Si no te corre prisa, añádelo a tu lista de deseos y compara con su historial de precios.
 
 ### ¿Qué pasa con mi móvil antiguo?
 Antes de venderlo o regalarlo, haz una copia de seguridad, cierra tus cuentas y restáuralo de fábrica. Muchas tiendas ofrecen además un descuento si lo entregas.

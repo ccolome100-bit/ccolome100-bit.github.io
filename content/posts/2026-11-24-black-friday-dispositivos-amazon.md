@@ -2,13 +2,16 @@
 title: "Black Friday 2026: qué Echo, Kindle y Fire TV merece la pena comprar"
 description: "Guía rápida de los dispositivos de Amazon en Black Friday: qué Echo, Kindle o Fire TV elegir según lo que necesitas, cuáles evitar y cómo saber si el precio es de verdad una oferta."
 date: 2026-11-24
+updated: 2026-12-01
 category: apps
 emoji: 🛍️
 tags: black friday, amazon, kindle, echo, alexa, fire tv
 slug: black-friday-dispositivos-amazon
 ---
 
-En Black Friday, los dispositivos de Amazon (Echo, Kindle y Fire TV) suelen bajar más que casi cualquier otro producto. Si estabas pensando en un **altavoz con Alexa**, un **lector de libros electrónicos** o en **convertir tu tele en inteligente**, esta es la mejor semana del año para hacerlo. La Semana de Black Friday de Amazon va del **19 al 30 de noviembre**, y las ofertas en sus propios dispositivos empezaron incluso antes.
+> **Actualizado el 1 de diciembre de 2026:** la Semana de Black Friday de Amazon terminó el 30 de noviembre (Cyber Monday) y la mayoría de descuentos ya no están activos. Los consejos para elegir siguen sirviendo para los regalos de Navidad o para las rebajas de enero: añade lo que te interese a tu lista de deseos y mira el historial de precios antes de comprar.
+
+En Black Friday, los dispositivos de Amazon (Echo, Kindle y Fire TV) suelen bajar más que casi cualquier otro producto. Si estabas pensando en un **altavoz con Alexa**, un **lector de libros electrónicos** o en **convertir tu tele en inteligente**, las fechas de ofertas son el mejor momento para hacerlo. La Semana de Black Friday de Amazon fue del **19 al 30 de noviembre**; si se te pasó, la próxima ocasión suele ser en Navidad o en las rebajas de enero.
 
 Aquí tienes cuál elegir según lo que necesitas y cómo no pagar de más.
 
@@ -17,7 +20,7 @@ Aquí tienes cuál elegir según lo que necesitas y cómo no pagar de más.
 | Si quieres… | Elige |
 |---|---|
 | Un altavoz para el dormitorio o el despacho (música, alarmas, preguntas) | **Echo Dot** |
-| La forma más barata de empezar con la casa inteligente | **Echo Pop**, a menudo en pack con un enchufe inteligente |
+| La forma más barata de empezar con la casa inteligente | **Echo Dot**, a menudo en pack con un enchufe o una bombilla inteligente |
 | Una pantalla para la cocina (recetas, temporizadores, videollamadas) | **Echo Show 8** |
 | Un despertador con pantalla para la mesita | **Echo Show 5** |
 | El mejor sonido para escuchar música | **Echo Studio** |
@@ -36,7 +39,7 @@ Aquí tienes cuál elegir según lo que necesitas y cómo no pagar de más.
 ## Fire TV: convierte cualquier tele en inteligente
 
 - **Fire TV Stick HD:** solo para teles pequeñas o una segunda tele que no sea 4K.
-- **Fire TV Stick 4K / 4K Plus:** la opción recomendable para la mayoría de teles 4K.
+- **Fire TV Stick 4K Select / 4K Plus:** la opción recomendable para la mayoría de teles 4K.
 - **Fire TV Stick 4K Max:** para teles grandes, si usas muchas apps o quieres que todo vaya más fluido.
 
 Con cualquiera tendrás Netflix, Prime Video, YouTube, Disney+ y otras apps en la tele, y podrás buscar con la voz desde el mando.
@@ -51,7 +54,7 @@ Con cualquiera tendrás Netflix, Prime Video, YouTube, Disney+ y otras apps en l
 
 ## Productos que te pueden ayudar
 
-- **Echo con Alexa:** desde el pequeño Echo Pop hasta el Echo Studio; compara modelos y precios del momento. [[amazon:echo alexa|Ver altavoces Echo en Amazon]]
+- **Echo con Alexa:** desde el pequeño Echo Dot hasta el Echo Studio; compara modelos y precios del momento. [[amazon:echo alexa|Ver altavoces Echo en Amazon]]
 - **Kindle:** el regalo perfecto para cualquiera que lea; mira bien si incluye anuncios y si es resistente al agua. [[amazon:kindle paperwhite|Ver lectores Kindle en Amazon]]
 - **Fire TV Stick:** la forma más barata de tener todas las apps en la tele. [[amazon:fire tv stick 4k|Ver Fire TV Stick en Amazon]]
 - **Enchufes y bombillas inteligentes:** el complemento ideal para un Echo; podrás encender luces o aparatos con la voz. [[amazon:enchufe inteligente compatible alexa|Ver enchufes inteligentes en Amazon]]
@@ -62,10 +65,10 @@ Comprar el modelo más barato solo porque tiene el descuento más grande. Un Fir
 
 ## Preguntas frecuentes
 
-### ¿Cuándo terminan las ofertas de Amazon?
-La Semana de Black Friday de Amazon termina el lunes 30 de noviembre (Cyber Monday) a las 23:59.
+### ¿Cuándo terminaron las ofertas de Amazon?
+La Semana de Black Friday de Amazon terminó el lunes 30 de noviembre (Cyber Monday) a las 23:59. Después suele haber ofertas puntuales antes de Navidad y en las rebajas de enero.
 
-### ¿Necesito Prime para comprar en Black Friday?
+### ¿Necesito Prime para aprovechar las ofertas?
 No para la mayoría de ofertas, aunque hay algunas exclusivas para miembros Prime y el envío rápido gratuito es una ventaja de Prime.
 
 ### ¿Qué es mejor para regalar, un Kindle o un Echo?
