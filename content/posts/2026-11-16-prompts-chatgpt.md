@@ -161,6 +161,20 @@ Cambia lo que está entre corchetes por tus datos. Funcionan igual en ChatGPT, C
 
 Cuando un prompt te funcione bien, guárdalo en una nota. Muchas herramientas permiten además guardar instrucciones personalizadas (por ejemplo, tu profesión o el tono que prefieres) para no tener que repetirlas en cada conversación. Búscalo en los ajustes de tu IA, como «Personalización» o «Instrucciones personalizadas».
 
+## Lista de comprobación antes de enviar un prompt
+
+Antes de pulsar Enter, repasa estas preguntas. Si contestas «no» a alguna, añade esa información y la respuesta mejorará:
+
+- **¿He dicho qué quiero conseguir?** El objetivo final, no solo la tarea: «quiero que mi casero arregle la caldera», no «escribe un correo».
+- **¿Sabe la IA para quién es?** Edad, nivel de conocimientos y relación contigo (jefe, cliente, hijo…).
+- **¿He dado los datos concretos?** Fechas, cifras, nombres de producto y lo que ya has probado.
+- **¿He dicho qué evitar?** Tecnicismos, emojis, un tono demasiado formal, ingredientes que no comes…
+- **¿He pedido un formato y una extensión?** Lista, tabla, correo, número de palabras o de puntos.
+- **¿He quitado los datos sensibles?** Nada de contraseñas, DNI, cuentas bancarias, datos de salud ni información privada de otras personas.
+- **¿Le he dejado preguntar?** Termina con «Si te falta información, pregúntame antes de responder».
+
+Con la respuesta delante, una última comprobación: si incluye cifras, fechas, precios o leyes, verifícalos en una fuente oficial antes de usarlos.
+
 ## Error común que debes evitar
 
 Pensar que existen «prompts mágicos» que hay que comprar. Muchas guías y cursos venden listas de prompts que no son más que peticiones bien explicadas. Con la fórmula de este artículo puedes escribir los tuyos, adaptados a lo que de verdad necesitas.

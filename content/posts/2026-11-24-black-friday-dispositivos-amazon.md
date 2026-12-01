@@ -52,6 +52,26 @@ Con cualquiera tendrás Netflix, Prime Video, YouTube, Disney+ y otras apps en l
 4. **Crea alertas y usa la lista de deseos.** Añade lo que te interesa y Amazon te avisa si baja de precio.
 5. **Compra tranquilo para regalar:** la mayoría de productos comprados entre el 1 de noviembre y el 6 de enero se pueden devolver hasta el 6 de febrero.
 
+## Qué regalar a cada persona (y qué comprobar antes)
+
+| Para… | Mejor opción | Por qué |
+|---|---|---|
+| Abuelos o familiares que viven lejos | **Echo Show 8** | Videollamadas solo con la voz, con otro Echo Show o con la app Alexa del móvil |
+| Alguien que lee en la playa o en la bañera | **Kindle Paperwhite** | Resistente al agua y con luz cálida para leer de noche |
+| Fans del cómic y la novela gráfica | **Kindle Colorsoft** | La pantalla a color hace justicia a las viñetas |
+| Estudiantes o quien toma muchas notas | **Kindle Scribe** | Permite escribir a mano y subrayar PDF |
+| Quien tiene una tele que no es inteligente o ya va lenta | **Fire TV Stick 4K** | Renueva la tele por mucho menos que comprar una nueva |
+| Quien quiere probar la casa inteligente | **Echo Dot + enchufe inteligente** | Encender una lámpara con la voz convence a cualquiera |
+
+### Lista de comprobación antes de comprar
+
+- **Wifi en casa de quien lo recibe.** Todos necesitan internet para configurarse; sin wifi, un Echo o un Fire TV sirven de muy poco.
+- **Una cuenta de Amazon.** Hay que iniciar sesión con una cuenta de Amazon para usarlos (no hace falta que sea Prime).
+- **Márcalo como regalo.** Los dispositivos de Amazon pueden llegar ya vinculados a la cuenta de quien los compra. Elige la opción de regalo al pagar o desvincúlalo después en «Gestionar contenido y dispositivos», para que la otra persona use su propia cuenta.
+- **Puerto HDMI libre y enchufe cerca de la tele** (para el Fire TV). Comprueba también si la tele es 4K antes de elegir modelo.
+- **Con o sin anuncios** (Kindle): decide si te importa ver publicidad en la pantalla de bloqueo.
+- **Privacidad:** los Echo tienen un botón para desactivar el micrófono y los Echo Show con cámara incluyen una tapa para cubrirla. Enséñaselo a quien lo reciba.
+
 ## Productos que te pueden ayudar
 
 - **Echo con Alexa:** desde el pequeño Echo Dot hasta el Echo Studio; compara modelos y precios del momento. [[amazon:echo alexa|Ver altavoces Echo en Amazon]]

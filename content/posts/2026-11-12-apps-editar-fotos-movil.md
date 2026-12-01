@@ -2,7 +2,7 @@
 title: "Las mejores apps para editar fotos gratis en el móvil (Android y iPhone)"
 description: "Las mejores aplicaciones gratis para editar fotos en Android y iPhone: Snapseed, Lightroom, VSCO, Canva, Picsart y más. Cuál elegir para retocar, recortar o mejorar tus fotos."
 date: 2026-11-12
-updated: 2026-11-24
+updated: 2026-12-01
 category: apps
 emoji: 🎨
 tags: fotografía, apps gratis, edición de fotos, android, iphone
@@ -85,6 +85,23 @@ Para que tus fotos queden naturales, edita siempre en este orden:
 3. **Corrige el color:** temperatura y saturación, con moderación.
 4. **Retoca detalles:** manchas, objetos, nitidez.
 5. **Aplica un filtro**, si quieres, al final y con poca intensidad.
+
+## Cómo arreglar los problemas más habituales
+
+Casi todas las fotos del móvil fallan por lo mismo. Aquí tienes qué ajuste tocar en cada caso y con qué herramienta hacerlo gratis:
+
+| Problema | Qué ajustar | Dónde hacerlo |
+|---|---|---|
+| Foto oscura o a contraluz (la cara sale negra) | Sube **Sombras** antes que el brillo general | Editor de la galería o Snapseed › Ajustar imagen |
+| Cielo quemado, completamente blanco | Baja **Altas luces** | Editor de la galería o Lightroom |
+| Tonos amarillos o naranjas (luz de interior) | Baja la **Temperatura** o **Calidez** | Editor de la galería o Snapseed › Balance de blancos |
+| Horizonte o edificios torcidos | **Enderezar** y corregir la **Perspectiva** | Editor de la galería (recortar) o Snapseed › Perspectiva |
+| Foto con grano o «ruido» (hecha de noche) | Reducción de ruido y menos nitidez | Lightroom › Detalle |
+| Algo que sobra (una papelera, un cable) | Herramienta de borrado | Borrador mágico (Google Fotos), Limpiar (iPhone) o Corrector de Snapseed |
+| Foto ligeramente movida | Sube un poco la nitidez y no la amplíes mucho | Snapseed › Detalles |
+| Ojos rojos o brillos en la piel | Retoque de retrato | Photoshop Express o Snapseed › Retrato |
+
+**Truco:** antes de editar, guarda una copia de la foto original (o comprueba que la app guarda la edición como copia). Así siempre podrás comparar y volver atrás.
 
 ## Productos que te pueden ayudar
 
