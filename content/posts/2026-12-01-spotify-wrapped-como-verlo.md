@@ -1,7 +1,8 @@
 ---
-title: "Spotify Wrapped 2026: cuándo sale, cómo verlo y qué hacer si no te aparece"
-description: "Cómo ver tu Spotify Wrapped 2026 en el móvil paso a paso, cuándo se espera, por qué a veces no aparece y cómo consultar tus canciones más escuchadas en cualquier momento del año."
+title: "Spotify Wrapped 2026 ya está disponible: cómo verlo paso a paso y qué hacer si no te aparece"
+description: "Spotify Wrapped 2026 salió el 2 de diciembre: cómo verlo en el móvil paso a paso, qué hacer si no te aparece, las novedades de este año (alma gemela musical, tu año como libro) y si sirve sin Premium."
 date: 2026-12-01
+updated: 2026-12-03
 category: apps
 emoji: 🎧
 tags: spotify, spotify wrapped, música, resumen anual, apps
@@ -10,7 +11,7 @@ slug: spotify-wrapped-como-verlo
 
 **Spotify Wrapped** es el resumen anual que Spotify prepara para cada usuario: tus canciones, artistas, géneros y pódcast más escuchados del año, presentados como historias que puedes compartir en Instagram o WhatsApp. Para verlo solo necesitas **la app de Spotify actualizada en el móvil** y haber escuchado música durante el año, tanto si tienes la cuenta gratuita como Premium.
 
-Spotify no anuncia la fecha con antelación, pero en los últimos años lo ha lanzado **el primer miércoles de diciembre**, y la propia plataforma avisó el 30 de noviembre de que el Wrapped de 2026 «llega pronto». Todo apunta al **miércoles 2 de diciembre de 2026**.
+**Ya está disponible:** Spotify lanzó el Wrapped 2026 el **miércoles 2 de diciembre**, para cuentas gratuitas y Premium. Resume lo que escuchaste entre el **1 de enero y el 15 de noviembre**.
 
 ## Cómo ver tu Spotify Wrapped paso a paso
 
@@ -20,7 +21,18 @@ Spotify no anuncia la fecha con antelación, pero en los últimos años lo ha la
 4. **Comparte** cualquier tarjeta con el botón de compartir que aparece abajo: puedes enviarla a Instagram, WhatsApp o guardarla como imagen.
 5. **Escucha tu lista «Tus canciones top 2026»**, que se crea automáticamente en tu biblioteca con tus canciones más escuchadas.
 
-Si no ves el banner, escribe **«Wrapped»** en el buscador de Spotify: suele aparecer como primer resultado.
+Si no ves el banner, escribe **«2026 Wrapped»** en el buscador de Spotify: suele aparecer como primer resultado.
+
+## Novedades del Wrapped 2026
+
+Además de tus canciones, artistas y géneros más escuchados, este año trae varias historias nuevas:
+
+- **Audio Twin (tu «alma gemela» musical):** te conecta con una persona de otra parte del mundo que tiene gustos muy parecidos a los tuyos.
+- **Tu año como libro (Your Year as a Book):** convierte lo que has escuchado en el título de un libro que resume tu año.
+- **Máquina del tiempo (Time Machine):** te deja volver a ver tus hábitos de escucha de años anteriores.
+- **Sound Status:** otra de las historias nuevas de esta edición.
+
+Las novedades pueden tardar unas horas más que el resto en aparecer en algunos móviles.
 
 ## Si no te aparece el Wrapped
 
@@ -28,7 +40,7 @@ Si no ves el banner, escribe **«Wrapped»** en el buscador de Spotify: suele ap
 |---|---|
 | No sale el banner en Inicio | Actualiza la app, ciérrala del todo y vuelve a abrirla |
 | Sigue sin aparecer | Busca «Wrapped» en el buscador de la app |
-| Lo intentas desde el ordenador | La experiencia completa es para la **app del móvil**; en el ordenador solo verás algunas partes |
+| Lo intentas desde el ordenador | La experiencia completa es para la **app del móvil**; en spotify.com/wrapped solo verás información general |
 | Se queda cargando o va a trompicones | Cambia de wifi a datos (o al revés) y cierra otras apps |
 | Te dice que no tienes suficiente actividad | Necesitas haber escuchado contenido durante el año con esa misma cuenta |
 | Aparecen canciones que no reconoces | Alguien ha usado tu cuenta: revisa la seguridad (te lo explicamos más abajo) |
@@ -37,7 +49,7 @@ Los primeros días el lanzamiento llega a millones de personas a la vez, así qu
 
 ## Qué datos cuenta (y cuáles no)
 
-- **Cuenta:** lo que escuchas desde el 1 de enero hasta mediados o finales de noviembre, aproximadamente. Spotify no publica la fecha exacta de cierre.
+- **Cuenta:** lo que escuchaste desde el 1 de enero hasta el 15 de noviembre de 2026.
 - **No cuenta:** lo que escuches en una **sesión privada** ni, normalmente, lo que reproduces en la cuenta de otra persona.
 - **Cuidado con los altavoces y la tele:** si pones música para dormir, sonidos de lluvia o música infantil desde tu cuenta, también entra en tu resumen. Por eso a veces el «artista favorito» es una canción de cuna.
 
@@ -84,6 +96,9 @@ Buscar «ver mi Spotify Wrapped» en Google y entrar en webs que te piden inicia
 
 ## Preguntas frecuentes
 
+### ¿Cuándo salió el Spotify Wrapped 2026?
+El miércoles 2 de diciembre de 2026, para todos los usuarios de la app en los países donde funciona Spotify.
+
 ### ¿El Wrapped es solo para Premium?
 No. Lo pueden ver tanto los usuarios gratuitos como los de pago, siempre que hayan escuchado contenido durante el año.
 
@@ -94,4 +109,4 @@ Suele estar disponible durante todo diciembre y algunas semanas de enero. La lis
 Las historias no, pero las listas «Tus canciones top» de cada año siguen disponibles si las guardaste. Búscalas en tu biblioteca.
 
 ### ¿Por qué mi Wrapped no coincide con lo que he escuchado en diciembre?
-Porque Spotify deja de contar unas semanas antes de publicarlo. Lo que escuches en diciembre no aparece en el Wrapped de este año.
+Porque Spotify dejó de contar el 15 de noviembre. Lo que escuches desde entonces no aparece en el Wrapped de este año.
