@@ -2,6 +2,7 @@
 title: "Los mejores editores de fotos online gratis (sin descargar nada)"
 description: "Editores de fotos online gratis que funcionan en el navegador del móvil o del ordenador: Photopea, Canva, Pixlr, Adobe Express y más. Qué hace cada uno y cuál elegir."
 date: 2026-11-29
+updated: 2026-12-07
 category: apps
 emoji: 🖼️
 tags: editor de fotos online, editar fotos gratis, photopea, canva, pixlr, adobe express
@@ -49,7 +50,7 @@ Especializado en arreglar fotos rápido: mejora automática, retoque de retratos
 
 ## ¿Y en el móvil?
 
-Todos los de la lista funcionan en el navegador del móvil, pero si vas a editar a menudo desde el teléfono, una app suele ir más fluida. Tenemos una guía con las mejores apps para editar fotos gratis en Android y iPhone. Y recuerda que el editor de la galería de tu móvil (Fotos en iPhone, Google Fotos en Android) ya recorta, endereza y mejora fotos sin instalar nada.
+Todos los de la lista funcionan en el navegador del móvil, pero si vas a editar a menudo desde el teléfono, una app suele ir más fluida. Tenemos una guía con las [mejores apps para editar fotos gratis en Android y iPhone](/apps-editar-fotos-movil/). Y recuerda que el editor de la galería de tu móvil (Fotos en iPhone, Google Fotos en Android) ya recorta, endereza y mejora fotos sin instalar nada.
 
 ## Qué editor elegir según lo que quieras hacer
 
@@ -58,6 +59,27 @@ Todos los de la lista funcionan en el navegador del móvil, pero si vas a editar
 - **Una publicación para Instagram o una invitación:** Canva.
 - **Un montaje con varias fotos o capas:** Photopea.
 - **Quitar un objeto o persona:** las herramientas con IA de Pixlr, Adobe Express o el Borrador mágico de Google Fotos.
+
+## Paso a paso: quitar el fondo de una foto gratis
+
+Es lo que más se busca en un editor online, y se hace en menos de un minuto:
+
+1. Entra en **Adobe Express** o **Canva** desde el navegador e inicia sesión con tu cuenta de Google o Apple.
+2. Busca la herramienta **Quitar fondo** (en Adobe Express aparece en la página de inicio; en Canva, al seleccionar la foto, en **Editar foto**).
+3. **Sube la foto.** Funciona mejor si la persona u objeto se distingue bien del fondo.
+4. Revisa el borde: si se ha comido parte del pelo o de un brazo, usa el pincel de **Restaurar** para recuperarlo.
+5. **Descarga en PNG.** Es el formato que mantiene el fondo transparente; en JPG el fondo se vuelve blanco.
+
+**Para qué sirve:** fotos de producto para vender en Wallapop o Vinted, fotos de carné con fondo blanco, stickers para WhatsApp o montajes con otro fondo.
+
+## Qué hacer si la foto pierde calidad
+
+| Problema | Causa | Solución |
+|---|---|---|
+| La foto sale borrosa al descargarla | Se ha descargado en baja resolución | Elige la calidad más alta o el tamaño original al descargar |
+| Aparece una marca de agua | Función de pago en la versión gratuita | Prueba la misma herramienta en otro editor de la lista |
+| Los colores cambian al subirla a Instagram | Instagram comprime las fotos | Sube en JPG de buena calidad y con el tamaño que pide cada red |
+| No puedes abrir la foto del iPhone | Formato HEIC | En el iPhone, Ajustes › Cámara › Formatos › **Más compatible** |
 
 ## Consejos para que tus fotos queden mejor
 

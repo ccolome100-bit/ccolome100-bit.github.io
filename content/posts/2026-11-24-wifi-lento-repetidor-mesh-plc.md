@@ -2,6 +2,7 @@
 title: "El wifi no llega a toda la casa: ¿repetidor, mesh o PLC?"
 description: "Por qué el wifi va lento en algunas habitaciones, qué probar gratis antes de comprar nada y qué elegir según tu casa: repetidor wifi, sistema mesh o adaptadores PLC."
 date: 2026-11-24
+updated: 2026-12-07
 category: apps
 emoji: 📶
 tags: wifi, router, repetidor wifi, wifi mesh, plc, internet lento
@@ -16,6 +17,8 @@ Haz un test de velocidad (por ejemplo en fast.com) en dos sitios:
 
 1. **Junto al router**, conectado por wifi.
 2. **En la habitación donde va mal.**
+
+Si tienes una VPN activada, desconéctala antes de hacer el test: muchas reducen bastante la velocidad. Te explicamos [qué es una VPN y cuándo merece la pena](/que-es-una-vpn/).
 
 Si junto al router ya va lento, el problema es la línea o el propio router: llama a tu compañía. Si cerca va bien y lejos va mal, el problema es la cobertura y esta guía es para ti.
 

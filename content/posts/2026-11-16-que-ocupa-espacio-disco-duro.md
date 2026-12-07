@@ -78,7 +78,7 @@ Sigue este orden, de lo más seguro a lo que requiere revisar:
 
 1. **Vacía la papelera.** Parece obvio, pero a veces son varios gigas.
 2. **Liberar espacio de Windows** (Configuración › Sistema › Almacenamiento › Archivos temporales): marca archivos temporales, caché de miniaturas y restos de actualizaciones.
-3. **Carpeta Descargas:** ordena por tamaño y borra instaladores y archivos que ya no necesitas.
+3. **Carpeta Descargas:** ordena por tamaño y borra instaladores y archivos que ya no necesitas. Revisa también **Imágenes › Capturas de pantalla**: si haces muchas, se acumulan sin que te des cuenta (aquí tienes [todas las formas de hacer capturas de pantalla en Windows](/captura-pantalla-windows/)).
 4. **Programas y juegos que no usas:** desinstálalos desde Configuración › Aplicaciones, ordenados por tamaño.
 5. **Vídeos y fotos:** pásalos a un disco externo o a la nube si ocupan mucho.
 6. **Activa el Sensor de almacenamiento** para que Windows haga la limpieza básica solo cada mes.

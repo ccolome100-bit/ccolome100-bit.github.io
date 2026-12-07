@@ -101,6 +101,8 @@ Copia esta estructura y cambia lo que está entre corchetes:
 | Las caras de tu foto cambian | «Mantén las caras exactamente como en la foto original» |
 | Quieres otra versión parecida | «Haz otra versión igual pero con [cambio concreto]» |
 
+Para añadir texto, recortar o quitar el fondo de la imagen que has creado, puedes usar cualquiera de estos [editores de fotos online gratis](/editor-fotos-online-gratis/).
+
 ## Error común que debes evitar
 
 Pedir algo demasiado vago y rendirse a la primera. La primera imagen casi nunca es la definitiva: lo normal es ir afinando con dos o tres peticiones. Trata a la IA como a un diseñador al que le vas dando indicaciones.

@@ -30,7 +30,7 @@ La ruta cambia según la marca:
 
 ## 2. Comprueba que el wifi funciona de verdad
 
-A veces el móvil está «conectado» al wifi, pero ese wifi **no tiene internet** (el router se ha colgado, o es un wifi público que pide registrarse). Entonces el móvil usa los datos sin avisar.
+A veces el móvil está «conectado» al wifi, pero ese wifi **no tiene internet** (el router se ha colgado, o es un wifi público que pide registrarse). Entonces el móvil usa los datos sin avisar. (Si te conectas a menudo a wifis públicos, te interesa saber [qué es una VPN](/que-es-una-vpn/) y cuándo usarla.)
 
 - Abre una web con los datos móviles **desactivados**. Si no carga, el problema es el wifi.
 - **Reinicia el router** desenchufándolo 30 segundos.
