@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-label="Los tres pasos del amigo invisible online">
+<rect width="800" height="380" rx="28" fill="#0d0e1a"/>
+<text x="400" y="56" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">Amigo invisible online en 3 pasos</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g transform="translate(150 200)"><circle r="78" fill="#141526" stroke="#b9a7ff" stroke-width="3"/>
+<g fill="#cbbcff"><circle cx="-26" cy="-22" r="12"/><circle cx="0" cy="-30" r="12"/><circle cx="26" cy="-22" r="12"/><path d="M-44 6 q18 -24 36 0z"/><path d="M-18 -2 q18 -24 36 0z"/><path d="M8 6 q18 -24 36 0z"/></g>
+<text y="34" font-size="16" font-weight="700" fill="#fff">1. Añade</text><text y="54" font-size="14" fill="#a3a4bb">a todos</text></g>
+<g transform="translate(400 200)"><circle r="78" fill="#141526" stroke="#7dd3fc" stroke-width="3"/>
+<rect x="-30" y="-48" width="60" height="44" rx="8" fill="none" stroke="#7dd3fc" stroke-width="3"/><circle cx="-12" cy="-30" r="4" fill="#7dd3fc"/><circle cx="12" cy="-22" r="4" fill="#7dd3fc"/><circle cx="0" cy="-26" r="4" fill="#7dd3fc"/>
+<text y="22" font-size="16" font-weight="700" fill="#fff">2. Sorteo</text><text y="42" font-size="14" fill="#a3a4bb">automático</text></g>
+<g transform="translate(650 200)"><circle r="78" fill="#141526" stroke="#f472b6" stroke-width="3"/>
+<rect x="-26" y="-44" width="52" height="36" rx="6" fill="#f472b6"/><rect x="-30" y="-52" width="60" height="12" rx="4" fill="#ec4899"/><rect x="-3" y="-52" width="6" height="44" fill="#fde68a"/>
+<text y="22" font-size="16" font-weight="700" fill="#fff">3. Cada uno</text><text y="42" font-size="14" fill="#a3a4bb">recibe el suyo</text><text y="60" font-size="14" fill="#a3a4bb">en privado</text></g>
+</g>
+<path d="M232 200 H 316" stroke="#fde68a" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M482 200 H 566" stroke="#fde68a" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="400" y="352" font-family="Arial,sans-serif" font-size="15" fill="#a3a4bb" text-anchor="middle">Ni siquiera quien organiza sabe a quién le toca cada uno</text>
+</svg>

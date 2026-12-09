@@ -162,3 +162,10 @@ a{color:var(--brand)}
 }
 [data-theme=dark] .pill{color:color-mix(in srgb,var(--c) 55%,white)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pill{color:color-mix(in srgb,var(--c) 55%,white)}}
+
+.aff-note{font-size:13px;color:var(--muted);border-left:3px solid var(--lilac);padding:6px 12px;margin:18px 0}
+.author-box{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line, rgba(127,127,127,.25));border-radius:14px;padding:16px 18px;margin:22px 0}
+.author-box img{flex:0 0 44px}
+.author-box p{margin:6px 0 0;font-size:14.5px;color:var(--muted);line-height:1.55}
+.prose img{display:block;max-width:100%;height:auto;border-radius:16px;margin:22px auto 6px}
+.prose p:has(> img) + p > em:only-child{display:block;text-align:center;font-size:13px;color:var(--muted)}

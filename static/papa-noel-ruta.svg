@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Trineo recorriendo el globo terráqueo">
+<defs><radialGradient id="g" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#2b3a7a"/><stop offset="1" stop-color="#121a3d"/></radialGradient>
+<linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0e1a"/><stop offset="1" stop-color="#1b1640"/></linearGradient></defs>
+<rect width="800" height="450" rx="28" fill="url(#bg2)"/>
+<g fill="#fff"><circle cx="60" cy="50" r="2"/><circle cx="140" cy="300" r="1.5"/><circle cx="720" cy="60" r="2"/><circle cx="660" cy="380" r="1.5"/><circle cx="250" cy="70" r="1.5"/><circle cx="560" cy="30" r="2"/><circle cx="760" cy="230" r="1.5"/><circle cx="40" cy="200" r="1.5"/></g>
+<circle cx="400" cy="205" r="125" fill="url(#g)" stroke="#7dd3fc" stroke-width="3"/>
+<g fill="#3fae7a" opacity=".85" transform="translate(400 205) scale(.83) translate(-400 -250)"><path d="M320 170c30-20 70-15 85 5 10 15-10 30-30 28-20-2-30 15-50 10-20-6-25-30-5-43z"/><path d="M420 230c25-10 60 0 70 25 8 22-15 45-40 40-22-4-20-25-35-35-12-9-12-24 5-30z"/><path d="M300 270c20-5 40 10 38 30-2 22-25 35-40 25-15-10-18-50 2-55z"/></g>
+<ellipse cx="400" cy="205" rx="125" ry="45" fill="none" stroke="#7dd3fc" stroke-opacity=".35"/>
+<path d="M150 110 C 280 30, 520 30, 650 120" fill="none" stroke="#fde68a" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<g transform="translate(600 92) rotate(18)">
+<path d="M-40 10 h70 q14 0 14 -14" fill="none" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+<path d="M-34 6 q-6 -24 18 -26 h30 q10 0 8 10 l-6 16z" fill="#ef4444"/>
+<circle cx="-6" cy="-28" r="9" fill="#fcd7b6"/><path d="M-16 -32 q10 -16 22 -4 z" fill="#ef4444"/><circle cx="8" cy="-36" r="3" fill="#fff"/>
+</g>
+<g transform="translate(120 350)"><rect width="230" height="70" rx="16" fill="#141526" stroke="#b9a7ff" stroke-width="2"/>
+<text x="20" y="30" font-family="Arial,sans-serif" font-size="14" fill="#a3a4bb">Próxima parada</text>
+<text x="20" y="54" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">Europa 🎁</text></g>
+<g transform="translate(470 350)"><rect width="210" height="70" rx="16" fill="#141526" stroke="#7dd3fc" stroke-width="2"/>
+<text x="20" y="30" font-family="Arial,sans-serif" font-size="14" fill="#a3a4bb">Noche del</text>
+<text x="20" y="54" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">24 de diciembre</text></g>
+</svg>

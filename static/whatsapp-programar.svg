@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Móvil con un mensaje programado para las 00:00">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1640"/><stop offset="1" stop-color="#0d0e1a"/></linearGradient></defs>
+<rect width="800" height="450" rx="28" fill="url(#bg)"/>
+<g fill="#fff" opacity=".7"><circle cx="70" cy="60" r="2"/><circle cx="160" cy="120" r="1.5"/><circle cx="700" cy="70" r="2"/><circle cx="620" cy="140" r="1.5"/><circle cx="740" cy="380" r="2"/><circle cx="90" cy="390" r="1.5"/><circle cx="520" cy="40" r="1.5"/></g>
+<rect x="300" y="40" width="200" height="370" rx="30" fill="#141526" stroke="#b9a7ff" stroke-width="4"/>
+<rect x="318" y="72" width="164" height="300" rx="10" fill="#1e1f36"/>
+<rect x="370" y="52" width="60" height="8" rx="4" fill="#2c2d4a"/>
+<rect x="390" y="98" width="82" height="34" rx="12" fill="#2e3a2f"/><text x="431" y="120" font-family="Arial,sans-serif" font-size="13" fill="#d7f5dd" text-anchor="middle">¿Uvas listas?</text>
+<rect x="328" y="146" width="104" height="34" rx="12" fill="#2c2d4a"/><text x="380" y="168" font-family="Arial,sans-serif" font-size="13" fill="#ecebf5" text-anchor="middle">¡Siii! 🍇</text>
+<rect x="358" y="214" width="114" height="54" rx="12" fill="#3a2f5c" stroke="#b9a7ff" stroke-dasharray="5 4"/>
+<text x="415" y="237" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">¡Feliz Año! ✨</text>
+<text x="415" y="257" font-family="Arial,sans-serif" font-size="11" fill="#cbbcff" text-anchor="middle">⏰ programado</text>
+<rect x="328" y="330" width="110" height="30" rx="15" fill="#2c2d4a"/>
+<circle cx="458" cy="345" r="17" fill="#7dd3fc"/><path d="M451 337l14 8-14 8z" fill="#0d0e1a"/>
+<circle cx="458" cy="345" r="26" fill="none" stroke="#7dd3fc" stroke-width="2" opacity=".6"/>
+<g transform="translate(560 150)"><rect width="190" height="120" rx="18" fill="#141526" stroke="#7dd3fc" stroke-width="2"/>
+<text x="95" y="34" font-family="Arial,sans-serif" font-size="15" fill="#a3a4bb" text-anchor="middle">Enviar el</text>
+<text x="95" y="62" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">1 de enero</text>
+<text x="95" y="98" font-family="Courier New,monospace" font-size="30" font-weight="700" fill="#7dd3fc" text-anchor="middle">00:01</text></g>
+<path d="M500 300 C 530 300, 540 260, 560 240" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="6 5"/>
+<g transform="translate(60 160)"><text font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">Mantén pulsado</text><text y="30" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">el botón de enviar</text><text y="64" font-family="Arial,sans-serif" font-size="16" fill="#a3a4bb">y elige día y hora</text></g>
+</svg>
