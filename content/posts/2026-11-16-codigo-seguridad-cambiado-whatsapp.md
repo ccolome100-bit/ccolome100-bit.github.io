@@ -1,5 +1,5 @@
 ---
-title: "«Tu código de seguridad ha cambiado» en WhatsApp: qué significa"
+title: "«Tu código de seguridad ha cambiado» en WhatsApp: qué significa y si es peligroso"
 description: "Qué significa el aviso de código de seguridad cambiado en WhatsApp, por qué aparece, si es peligroso y cómo verificar que hablas con la persona correcta."
 date: 2026-11-16
 category: seguridad

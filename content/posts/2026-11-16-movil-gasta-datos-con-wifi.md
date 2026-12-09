@@ -1,8 +1,8 @@
 ---
-title: "Por qué mi móvil gasta datos aunque esté conectado al wifi"
-description: "Tu móvil puede consumir datos móviles aunque tengas wifi por el asistente de wifi, una conexión lenta o apps en segundo plano. Así lo detectas y lo evitas."
+title: "Por qué mi móvil gasta datos aunque esté conectado al wifi (y el ajuste que lo arregla)"
+description: "Si tu móvil gasta datos con wifi, el culpable suele ser un ajuste activado de serie: Asistencia para Wi-Fi en iPhone o «Cambiar a datos móviles» en Samsung y Android. Cómo quitarlo en 1 minuto."
 date: 2026-11-16
-updated: 2026-11-30
+updated: 2026-12-09
 category: movil
 emoji: 📶
 tags: datos móviles, wifi, android, iphone, ahorro de datos
@@ -27,6 +27,8 @@ La ruta cambia según la marca:
 - **Samsung:** Ajustes › Conexiones › Wi-Fi › tres puntos › **Intelligent Wi-Fi** › desactiva **Cambiar a datos móviles**.
 - **Google Pixel y otros:** Ajustes › Redes e internet › Internet › Preferencias de red › desactiva **Cambiar automáticamente a datos móviles** (si aparece).
 - **Xiaomi:** Ajustes › Wi-Fi › Asistente de Wi-Fi › desactiva el cambio a datos.
+
+**Si has activado alguna vez las opciones de desarrollador**, revisa también **Datos móviles siempre activos**: mantiene los datos conectados aunque estés en wifi para cambiar de red más rápido. Lo encontrarás en Ajustes › Opciones de desarrollador; si nunca las has activado, no te afecta.
 
 ## 2. Comprueba que el wifi funciona de verdad
 
@@ -83,6 +85,14 @@ Responde en orden y para en cuanto encuentres el problema:
 5. **¿Pasa justo al salir de casa?** Es normal: en cuanto pierdes el wifi, el móvil usa datos.
 
 ## Cuánto gasta cada cosa (orientativo)
+
+<div class="bars" role="list" aria-label="Datos aproximados por hora de uso">
+<div class="bar" role="listitem" style="--v:3%"><span>💬 WhatsApp (texto)</span><b>unos MB</b></div>
+<div class="bar" role="listitem" style="--v:8%"><span>🎵 Música</span><b>50–150 MB</b></div>
+<div class="bar" role="listitem" style="--v:13%"><span>📸 Redes con fotos</span><b>100–300 MB</b></div>
+<div class="bar" role="listitem" style="--v:35%"><span>📹 Videollamada</span><b>300–800 MB</b></div>
+<div class="bar" role="listitem" style="--v:100%"><span>🎬 Vídeo HD</span><b>1–3 GB</b></div>
+</div>
 
 | Uso | Datos aproximados por hora |
 |---|---|

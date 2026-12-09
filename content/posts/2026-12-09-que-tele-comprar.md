@@ -24,6 +24,14 @@ Casi todo el mundo que cambia de tele dice lo mismo al cabo de un mes: «tendrí
 | 2,5 a 3 m | 55 a 65 pulgadas |
 | Más de 3 m | 65 pulgadas o más |
 
+<div class="bars" role="list" aria-label="Tamaño de tele recomendado según la distancia al sofá">
+<div class="bar" role="listitem" style="--v:45%"><span>📏 Menos de 1,5 m</span><b>32–43″</b></div>
+<div class="bar" role="listitem" style="--v:58%"><span>📏 1,5 a 2 m</span><b>43–50″</b></div>
+<div class="bar" role="listitem" style="--v:70%"><span>📏 2 a 2,5 m</span><b>50–55″</b></div>
+<div class="bar" role="listitem" style="--v:84%"><span>📏 2,5 a 3 m</span><b>55–65″</b></div>
+<div class="bar" role="listitem" style="--v:100%"><span>📏 Más de 3 m</span><b>65″ o más</b></div>
+</div>
+
 **Comprueba también el mueble:** mide el ancho y la profundidad. Algunas teles llevan las patas en los extremos y necesitan un mueble casi tan ancho como la pantalla.
 
 ## 2. El tipo de pantalla

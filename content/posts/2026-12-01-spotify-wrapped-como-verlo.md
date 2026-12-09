@@ -2,7 +2,7 @@
 title: "Spotify Wrapped 2026 ya está disponible: cómo verlo paso a paso y qué hacer si no te aparece"
 description: "Spotify Wrapped 2026 salió el 2 de diciembre: cómo verlo en el móvil paso a paso, qué hacer si no te aparece, las novedades de este año (alma gemela musical, tu año como libro) y si sirve sin Premium."
 date: 2026-12-01
-updated: 2026-12-03
+updated: 2026-12-09
 category: apps
 emoji: 🎧
 tags: spotify, spotify wrapped, música, resumen anual, apps
@@ -30,16 +30,37 @@ Además de tus canciones, artistas y géneros más escuchados, este año trae va
 - **Audio Twin (tu «alma gemela» musical):** te conecta con una persona de otra parte del mundo que tiene gustos muy parecidos a los tuyos.
 - **Tu año como libro (Your Year as a Book):** convierte lo que has escuchado en el título de un libro que resume tu año.
 - **Máquina del tiempo (Time Machine):** te deja volver a ver tus hábitos de escucha de años anteriores.
-- **Sound Status:** otra de las historias nuevas de esta edición.
+- **Tu rincón musical:** te sitúa en un mapa según lo que has escuchado durante el año.
+- **La canción que abrió tu 2026**, tu perfil emocional musical y una lista automática con las canciones que más has repetido.
+- **Estadísticas ampliadas:** desliza hacia arriba en un artista, canción, álbum, pódcast o playlist para ver más datos.
+- **Wrapped Party:** el juego en directo para retar a tus amigos vuelve por segundo año.
 
 Las novedades pueden tardar unas horas más que el resto en aparecer en algunos móviles.
+
+## Lo más escuchado en España en 2026
+
+<div class="bars" role="list" aria-label="Lo más escuchado en Spotify España en 2026">
+<div class="bar" role="listitem" style="--v:100%"><span>🥇 Artista más escuchado</span><b>Bad Bunny</b></div>
+<div class="bar" role="listitem" style="--v:100%"><span>🇪🇸 Artista español n.º 1</span><b>Quevedo</b></div>
+<div class="bar" role="listitem" style="--v:100%"><span>🎵 Canción n.º 1</span><b>«LA GRACIOSA» (Quevedo)</b></div>
+<div class="bar" role="listitem" style="--v:100%"><span>💿 Álbum n.º 1</span><b>EL BAIFO (Quevedo)</b></div>
+<div class="bar" role="listitem" style="--v:100%"><span>🎤 Artista femenina n.º 1</span><b>KAROL G</b></div>
+<div class="bar" role="listitem" style="--v:100%"><span>🎙️ Pódcast n.º 1</span><b>ROCA PROJECT</b></div>
+</div>
+
+**Quevedo** ha sido el gran protagonista del año en España: es el artista español más escuchado, firma las dos canciones más reproducidas («LA GRACIOSA», con Elvis Crespo, y «AL GOLPITO», con Nueva Línea) y su disco *EL BAIFO* supera incluso al de Bad Bunny. Detrás de él, entre los artistas españoles, aparecen **JC Reyes, La Pantera y Lucho RK**. En artistas femeninas manda **KAROL G**, por delante de **Aitana, Bad Gyal, Shakira y ROSALÍA**.
+
+A nivel mundial, **Bad Bunny** vuelve a ser el artista más escuchado por quinta vez, la canción más reproducida es «End of Beginning» de Djo y la artista revelación global es **KATSEYE**.
+
+¿Te ha salido algún nombre de esta lista en tu Wrapped? Compara tu resumen con el de tus amigos: es una de las historias que más se comparten estos días.
 
 ## Si no te aparece el Wrapped
 
 | Problema | Qué hacer |
 |---|---|
 | No sale el banner en Inicio | Actualiza la app, ciérrala del todo y vuelve a abrirla |
-| Sigue sin aparecer | Busca «Wrapped» en el buscador de la app |
+| Sigue sin aparecer | Busca «Wrapped» o «2026 Wrapped» en el buscador de la app |
+| Tampoco así | Abre spotify.com/wrapped desde el **navegador del móvil**: te lleva directamente al resumen |
 | Lo intentas desde el ordenador | La experiencia completa es para la **app del móvil**; en spotify.com/wrapped solo verás información general |
 | Se queda cargando o va a trompicones | Cambia de wifi a datos (o al revés) y cierra otras apps |
 | Te dice que no tienes suficiente actividad | Necesitas haber escuchado contenido durante el año con esa misma cuenta |

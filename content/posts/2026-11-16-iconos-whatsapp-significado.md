@@ -1,7 +1,8 @@
 ---
-title: "Qué significan los iconos de WhatsApp: ticks, reloj, círculos y más"
+title: "Qué significan los iconos de WhatsApp: ticks, reloj, círculos, @ y los símbolos nuevos"
 description: "Guía de todos los iconos de WhatsApp: el reloj, uno o dos ticks grises, ticks azules, el círculo de los mensajes temporales, la estrella, el candado y otros símbolos."
 date: 2026-11-16
+updated: 2026-12-09
 category: apps
 emoji: ✔️
 tags: whatsapp, iconos, ticks azules, trucos
@@ -52,6 +53,18 @@ Mantén pulsado tu mensaje y toca **Info** (o los tres puntos › Info). Verás 
 - **Círculo verde alrededor de la foto:** esa persona ha publicado un **estado** que aún no has visto.
 - **Círculo gris:** ya has visto todos sus estados.
 - **Punto verde en un contacto o grupo:** en algunas versiones, indica que está en línea o que hay actividad reciente en un canal o comunidad.
+
+## Los iconos «nuevos» dentro de los chats
+
+En los últimos cambios de diseño, WhatsApp ha sustituido algunos textos por iconos:
+
+| Icono | Significado |
+|---|---|
+| ••• Puntos suspensivos | La otra persona está escribiendo (sustituye al antiguo «Escribiendo…») |
+| 🎙️ Micrófono | La otra persona está grabando una nota de voz |
+| 〰️ Ondas de sonido (en grupos) | Hay un chat de voz activo en el grupo: puedes unirte o ignorarlo |
+
+Son solo informativos: no hace falta tocarlos y desaparecen en cuanto la otra persona deja de escribir o grabar.
 
 ## Iconos de la barra inferior
 
