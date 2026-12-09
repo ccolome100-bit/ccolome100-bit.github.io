@@ -355,6 +355,12 @@ def build_post(p, posts):
     {toc}
     <div class="prose">{body}</div>
     <div class="tags">{tags}</div>
+    {('<p class="aff-note">Esta guía incluye enlaces de afiliado de Amazon: si compras a través de ellos, recibo una pequeña comisión sin que te cueste nada más. Solo recomiendo productos que encajan con lo que se explica aquí.</p>' if 'amazon.es' in body else '')}
+    <div class="author-box">
+      <img src="/alien.svg" alt="" width="44" height="44">
+      <div><strong>Escrito por <a href="/sobre-nosotros/">{esc(CFG['owner_legal_name'])}</a></strong>
+      <p>Reviso cada guía antes de publicarla y la actualizo cuando cambian las apps, los pasos o los precios. ¿Has encontrado un error o algo que ya no funciona así? <a href="mailto:{esc(CFG['contact_email'])}">Escríbeme</a> y lo corrijo.</p></div>
+    </div>
     <div class="share">Compartir:
       <a target="_blank" rel="noopener" href="https://wa.me/?text={esc(p['title'])}%20{share_url}">WhatsApp</a>
       <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?url={share_url}&text={esc(p['title'])}">X</a>
