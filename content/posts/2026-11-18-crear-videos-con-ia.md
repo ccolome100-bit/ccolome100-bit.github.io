@@ -2,6 +2,7 @@
 title: "Cómo crear vídeos con IA gratis: herramientas y pasos"
 description: "Las mejores herramientas para crear vídeos con inteligencia artificial a partir de texto o fotos, qué puedes hacer gratis, ejemplos de peticiones y precauciones."
 date: 2026-11-18
+updated: 2026-12-09
 category: ia
 emoji: 🎬
 tags: vídeos con ia, kling, veo, capcut, inteligencia artificial
@@ -71,6 +72,29 @@ Piensa como un director de cine e incluye:
 ## Consejo: une varios clips cortos
 
 En lugar de pedir un vídeo largo, genera **varios clips de pocos segundos** con la misma descripción de estilo y únelos en CapCut o Canva con música y transiciones. El resultado parece mucho más profesional.
+
+## Qué formato usar en cada red social
+
+| Dónde lo vas a publicar | Formato | Duración recomendada |
+|---|---|---|
+| TikTok, Instagram Reels y YouTube Shorts | Vertical **9:16** | 15 a 60 segundos |
+| YouTube | Horizontal **16:9** | Lo que necesites |
+| Publicación de Instagram o Facebook | Cuadrado **1:1** o vertical **4:5** | Menos de 60 segundos |
+| WhatsApp (estados) | Vertical **9:16** | Hasta 60 segundos por estado |
+
+Elige el formato **antes** de generar el vídeo: recortarlo después suele cortar partes importantes de la imagen.
+
+## Ideas para empezar
+
+- **Felicitación de Navidad animada:** anima una foto familiar o crea una escena navideña con vuestros nombres.
+- **Presentación de un producto:** si vendes en Wallapop, Vinted o tu propia tienda, un clip corto mostrando el producto llama más la atención que una foto.
+- **Recuerdo de un viaje:** une varias fotos animadas con música en CapCut.
+- **Explicación para clase:** un vídeo corto que ilustre un concepto difícil de entender solo con texto.
+
+## Productos que te pueden ayudar
+
+- **Micrófono de solapa para el móvil:** si añades tu voz al vídeo, el sonido mejora muchísimo respecto al micrófono del teléfono. [[amazon:microfono solapa inalambrico movil|Ver micrófonos de solapa en Amazon]]
+- **Aro de luz con trípode:** para grabar las partes en las que sales tú con buena iluminación. [[amazon:aro de luz con tripode movil|Ver aros de luz en Amazon]]
 
 ## Error común que debes evitar
 

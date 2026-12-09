@@ -3,7 +3,7 @@ title: "El wifi no llega a toda la casa: ¿repetidor, mesh o PLC?"
 description: "Por qué el wifi va lento en algunas habitaciones, qué probar gratis antes de comprar nada y qué elegir según tu casa: repetidor wifi, sistema mesh o adaptadores PLC."
 date: 2026-11-24
 updated: 2026-12-07
-category: apps
+category: hogar
 emoji: 📶
 tags: wifi, router, repetidor wifi, wifi mesh, plc, internet lento
 slug: wifi-lento-repetidor-mesh-plc

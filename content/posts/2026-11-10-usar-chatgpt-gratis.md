@@ -2,6 +2,7 @@
 title: "Cómo usar ChatGPT gratis: guía para empezar en 5 minutos"
 description: "Qué puedes hacer con ChatGPT sin pagar, cómo crear tu cuenta, ejemplos útiles para el día a día y alternativas gratuitas como Claude, Gemini o Copilot."
 date: 2026-11-10
+updated: 2026-12-09
 category: ia
 emoji: 🤖
 tags: chatgpt, inteligencia artificial, ia gratis, productividad
@@ -65,6 +66,23 @@ Si la respuesta no te convence, no empieces de cero: dile qué cambiar («más c
 | Perplexity | Perplexity AI | Búsquedas con fuentes citadas |
 
 Todas tienen versión gratuita. Merece la pena probar dos o tres y quedarte con la que mejor encaje contigo.
+
+## Privacidad: qué hacer antes de contarle cosas
+
+- **Evita datos sensibles:** no escribas contraseñas, números de tarjeta, DNI ni datos médicos con nombre.
+- **Decide si quieres que use tus chats para mejorar el modelo:** en **Configuración › Controles de datos** puedes desactivar la opción que permite usar tus conversaciones para entrenar.
+- **Usa el chat temporal** para preguntas puntuales que no quieras que queden en tu historial.
+- **Borra conversaciones antiguas** desde el historial de la barra lateral si ya no las necesitas.
+
+## Problemas frecuentes y cómo arreglarlos
+
+| Problema | Qué hacer |
+|---|---|
+| Te dice que has llegado al límite | La versión gratuita tiene un límite de uso por horas. Espera un rato o continúa con otra herramienta gratuita. |
+| Se queda pensando o da error de red | Recarga la página, cambia de wifi a datos (o al revés) y vuelve a enviar el mensaje. |
+| Responde en inglés | Escríbele «responde siempre en español» al principio de la conversación. |
+| La respuesta es demasiado larga | Pídele «resúmelo en 5 líneas» o «en una lista de 3 puntos». |
+| Se ha inventado un dato | Pídele la fuente y compruébala. Para temas actuales, usa una herramienta que busque en internet. |
 
 ## Error común que debes evitar
 

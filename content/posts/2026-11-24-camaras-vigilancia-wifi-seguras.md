@@ -2,7 +2,7 @@
 title: "Cámaras de vigilancia wifi para casa: cómo elegirlas y usarlas de forma segura"
 description: "Qué mirar al comprar una cámara wifi para casa, cómo configurarla para que nadie más pueda verla, qué puedes grabar legalmente y los errores de seguridad más habituales."
 date: 2026-11-24
-category: seguridad
+category: hogar
 emoji: 📹
 tags: cámara wifi, seguridad en casa, videovigilancia, privacidad, contraseñas
 slug: camaras-vigilancia-wifi-seguras

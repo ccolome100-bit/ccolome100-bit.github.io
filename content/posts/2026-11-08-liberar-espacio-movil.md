@@ -1,94 +1,97 @@
 ---
-title: "Cómo liberar espacio en el móvil sin borrar tus fotos"
-description: "Guía paso a paso para recuperar varios gigas en Android y iPhone: caché, WhatsApp, apps olvidadas y fotos en la nube, sin perder nada importante."
+title: "Almacenamiento del móvil lleno: cómo liberar espacio en iPhone y Android sin borrar tus fotos"
+description: "Qué hacer cuando el móvil dice que el almacenamiento está lleno: cómo ver qué ocupa espacio, liberar gigas en WhatsApp, fotos, apps y caché en iPhone y Android, sin perder nada importante."
 date: 2026-11-08
+updated: 2026-12-09
 category: movil
-emoji: 📱
-tags: almacenamiento, android, iphone, whatsapp, trucos
+emoji: 🧹
+tags: almacenamiento lleno, liberar espacio, iphone, android, whatsapp, fotos
 slug: liberar-espacio-movil
 ---
 
-Si tu móvil te avisa de que el almacenamiento está lleno, lo más rápido es revisar **WhatsApp, la caché de las apps y las aplicaciones que no usas**. En la mayoría de teléfonos, solo con eso se recuperan entre 3 y 10 GB en menos de quince minutos, sin tocar tus fotos.
+Cuando el móvil avisa de que el **almacenamiento está lleno**, lo que más espacio ocupa casi siempre es lo mismo: **fotos y vídeos**, **WhatsApp** (sobre todo los vídeos y memes de los grupos) y **apps que no usas**. Revisando esas tres cosas en este orden puedes liberar varios gigas en 15 minutos, **sin borrar tus fotos**: basta con tener una copia en la nube o en un disco antes de quitarlas del móvil.
 
-Te explicamos cómo hacerlo en Android y en iPhone, de lo más rápido a lo más profundo.
+Primero mira qué ocupa espacio en tu teléfono y después sigue los pasos de tu sistema.
 
-## Paso 1: mira qué está ocupando espacio
+## Paso 1: mira qué ocupa más
 
-Antes de borrar nada, averigua dónde está el problema. Así no pierdes el tiempo.
+- **iPhone:** Ajustes › General › **Almacenamiento del iPhone**. Verás una barra de colores y la lista de apps ordenadas por tamaño, con recomendaciones automáticas.
+- **Android:** Ajustes › **Almacenamiento** (en algunos móviles, Ajustes › Mantenimiento del dispositivo › Almacenamiento). Verás cuánto ocupan imágenes, vídeos, apps y archivos.
 
-- **Android:** Ajustes › Almacenamiento (en algunos modelos, Ajustes › Mantenimiento del dispositivo › Almacenamiento).
-- **iPhone:** Ajustes › General › Almacenamiento del iPhone.
+Fíjate en las tres o cuatro categorías que más ocupan: ahí está el espacio que vas a recuperar.
 
-Verás una barra por categorías (apps, fotos, vídeos, sistema…) y la lista de aplicaciones ordenadas por tamaño. Apunta las tres que más ocupan: normalmente ahí está el 80 % del problema.
+## Paso 2: WhatsApp, el gran culpable
 
-## Paso 2: limpia WhatsApp (suele ser el gran culpable)
+WhatsApp guarda todos los vídeos, fotos, audios y documentos que te envían. En pocos meses puede ocupar varios gigas.
 
-WhatsApp guarda cada foto, vídeo, audio y sticker que recibes, incluidos los de grupos que ni miras.
+1. Abre WhatsApp › **Ajustes › Almacenamiento y datos › Administrar almacenamiento**.
+2. Arriba verás los **archivos de más de 5 MB** y los **reenviados muchas veces** (memes y cadenas). Selecciónalos y bórralos.
+3. Debajo aparecen los chats ordenados por espacio. Entra en los grupos más pesados y borra vídeos antiguos.
+4. Para que no vuelva a pasar, desactiva la **descarga automática** de vídeos en Ajustes › Almacenamiento y datos.
+5. En los grupos con muchos vídeos, activa los **mensajes temporales** o desactiva **Visibilidad de archivos multimedia** para que no se guarden en tu galería.
 
-1. Abre WhatsApp y entra en **Ajustes › Almacenamiento y datos › Administrar almacenamiento**.
-2. Arriba verás los archivos de más de 5 MB y los reenviados muchas veces. Revísalos y bórralos.
-3. Debajo aparecen los chats ordenados por tamaño. Entra en los grupos más pesados y elimina los vídeos.
-4. Para que no vuelva a pasar, ve a **Almacenamiento y datos › Descarga automática** y desactiva la descarga de vídeos con datos móviles y wifi.
+## Paso 3: fotos y vídeos sin perderlos
 
-> **Consejo:** en los ajustes de cada grupo puedes desactivar «Visibilidad de archivos» para que sus fotos no se guarden en tu galería.
+**Antes de borrar nada, asegúrate de que tienes copia.** Te lo explicamos en nuestra guía de [copia de seguridad del móvil](/copia-seguridad-movil/).
 
-## Paso 3: borra la caché y los datos temporales
+- **iPhone con iCloud:** activa **Optimizar almacenamiento** en Ajustes › [tu nombre] › iCloud › Fotos. El móvil guarda versiones ligeras y deja las originales en iCloud.
+- **Android con Google Fotos:** cuando tus fotos tengan copia, abre Google Fotos › tu foto de perfil › **Liberar espacio**. Borra del móvil solo las que ya están en la nube.
+- **Vacía la papelera de la galería:** las fotos borradas se quedan unos 30 días en «Eliminado recientemente» (iPhone) o en la Papelera (Android) y siguen ocupando espacio.
+- **Busca vídeos largos:** un minuto de vídeo en 4K puede ocupar varios cientos de megas. En la app Fotos, filtra por vídeos y revisa los más largos.
+- **Cambia la calidad de grabación:** si no necesitas 4K, graba en 1080p desde los ajustes de la cámara.
 
-La caché son archivos que las apps guardan para cargar más rápido. Con el tiempo crece muchísimo, sobre todo en redes sociales, navegadores y apps de streaming.
+## Paso 4: apps que no usas
 
-### En Android
+- **iPhone:** en Almacenamiento del iPhone, toca una app y elige **Desinstalar app**: se borra la app pero se guardan sus datos, y al reinstalarla sigue como estaba. También puedes activar **Desinstalar apps no usadas** para que el móvil lo haga solo.
+- **Android:** Ajustes › Aplicaciones, ordena por tamaño y desinstala las que no uses. La app **Files de Google** tiene un apartado de **Limpiar** que te sugiere apps sin usar, duplicados y archivos basura.
 
-1. Ve a **Ajustes › Aplicaciones**.
-2. Entra en una app pesada (Instagram, TikTok, Chrome, Spotify…).
-3. Pulsa **Almacenamiento › Borrar caché**.
+## Paso 5: caché y archivos olvidados
 
-No pulses «Borrar datos» salvo que quieras resetear la app: eso borra también tu sesión y ajustes.
+- **Navegador:** borra el historial y los datos de navegación de Chrome o Safari.
+- **Apps de música y series:** Spotify, Netflix o Prime Video guardan descargas. Borra las que ya hayas escuchado o visto.
+- **Carpeta Descargas (Android):** suele acumular PDF, instaladores y archivos que no recuerdas.
+- **Mensajes (iPhone):** en los ajustes de la app Mensajes, cambia **Conservar mensajes** a 1 año o 30 días.
 
-### En iPhone
+## Cuánto puedes recuperar
 
-iOS no tiene un botón de borrar caché. La alternativa es **Desinstalar app** (Ajustes › General › Almacenamiento del iPhone › elige la app): elimina la aplicación pero conserva tus documentos y datos. Al reinstalarla, vuelve limpia.
+| Qué limpias | Espacio que se suele liberar |
+|---|---|
+| Vídeos y memes de WhatsApp | De cientos de megas a varios gigas |
+| Fotos y vídeos con copia en la nube | Varios gigas |
+| Apps sin usar | De cientos de megas a algún giga |
+| Papelera de fotos | Depende de lo que hayas borrado este mes |
+| Caché del navegador y descargas | Cientos de megas |
 
-## Paso 4: elimina las apps que no usas
+## Si no quieres pagar la nube
 
-Todos tenemos juegos y apps que instalamos para algo puntual.
+Puedes pasar las fotos y vídeos a otro sitio y borrarlas del móvil:
 
-- **iPhone:** activa **Desinstalar apps no usadas** en Ajustes › App Store. El sistema las quita automáticamente cuando falta espacio, pero guarda tus datos.
-- **Android:** abre Google Play, toca tu foto › **Gestionar apps y dispositivo › Gestionar** y ordena por «Menos usadas».
+- **Al ordenador con el cable** del cargador.
+- **A un pendrive USB-C** que se conecta directamente al móvil (en iPhone con puerto USB-C, o con adaptador Lightning en modelos anteriores).
+- **A una tarjeta microSD** si tu Android tiene ranura.
 
-## Paso 5: lleva las fotos a la nube (sin perderlas)
+Ten siempre **dos copias** de las fotos importantes: por ejemplo, el ordenador y un disco externo.
 
-Las fotos y los vídeos suelen ser la categoría más grande. No hace falta borrarlas: puedes subirlas a la nube y dejar en el móvil solo una versión ligera.
+## Productos que te pueden ayudar
 
-| Servicio | Gratis | Ideal para |
-|---|---|---|
-| Google Fotos | 15 GB compartidos con Gmail y Drive | Android y iPhone |
-| iCloud Fotos | 5 GB | iPhone y Mac |
-| OneDrive | 5 GB | Usuarios de Windows |
-
-En **iPhone**, activa iCloud Fotos y luego **Optimizar almacenamiento**. En **Google Fotos**, cuando la copia esté completa, usa **Liberar espacio** desde tu perfil: borra del móvil lo que ya está a salvo en la nube.
-
-Si necesitas más espacio en la nube, los planes de pago más pequeños suelen costar unos pocos euros al mes.
-
-## Paso 6: revisa descargas y archivos olvidados
-
-- Abre la app **Archivos** (Files de Google en Android o Archivos en iPhone) y entra en **Descargas**: PDFs, APKs e instaladores que ya no necesitas.
-- Borra las **conversaciones antiguas de Mensajes** con fotos y vídeos. En iPhone puedes hacer que se eliminen solas en Ajustes › Mensajes › Conservar mensajes › 1 año.
-- Revisa las **listas offline** de Spotify, Netflix o YouTube: una temporada descargada puede ocupar varios gigas.
+- **Pendrive USB-C para móvil:** pasa fotos y vídeos sin ordenador ni nube. [[amazon:pendrive usb c movil 128gb|Ver pendrives USB-C en Amazon]]
+- **Tarjeta microSD:** si tu Android tiene ranura, multiplica el espacio por poco dinero. [[amazon:tarjeta microsd 256gb|Ver tarjetas microSD en Amazon]]
+- **Disco SSD externo:** para guardar copias de todas tus fotos y vídeos de varios años. [[amazon:disco ssd externo 1tb usb c|Ver discos SSD externos en Amazon]]
 
 ## Error común que debes evitar
 
-Las apps «limpiadoras» o «aceleradoras» que prometen liberar memoria con un toque suelen hacer lo mismo que tú puedes hacer gratis desde Ajustes, pero llenas de anuncios y pidiendo permisos innecesarios. Algunas incluso consumen más batería. Mejor evítalas.
+**Borrar fotos pensando que están en la nube sin comprobarlo.** Antes de liberar espacio, abre Google Fotos o iCloud desde el ordenador o la web y mira que están tus últimas fotos. Si la copia estaba pausada por falta de espacio en la nube o por estar en datos móviles, podrías perderlas.
 
 ## Preguntas frecuentes
 
-### ¿Borrar la caché elimina mis fotos o conversaciones?
-No. La caché son archivos temporales. Tus fotos, chats y cuentas siguen intactos; como mucho, la app tardará un poco más en cargar la primera vez.
+### ¿Por qué el móvil va lento cuando el almacenamiento está lleno?
+El sistema necesita espacio libre para trabajar, actualizarse y guardar archivos temporales. Con menos del 10 % libre, muchas apps se vuelven lentas o se cierran solas.
 
-### ¿Por qué «Sistema» u «Otros» ocupa tanto?
-Incluye el sistema operativo, actualizaciones descargadas y archivos temporales. Reiniciar el móvil y mantenerlo actualizado suele reducir ese espacio.
+### ¿Qué es «Otros» o «Datos del sistema»?
+Son archivos temporales, cachés y datos del sistema. Suelen reducirse solos al reiniciar el móvil o al liberar espacio en otras categorías.
 
-### ¿Cuánto espacio libre debería dejar?
-Lo ideal es mantener al menos un 10-15 % libre. Con el almacenamiento casi lleno, el móvil va más lento y las actualizaciones pueden fallar.
+### ¿Borrar la caché de una app borra mis datos?
+No. La caché son archivos temporales; la app los volverá a crear si los necesita. Lo que sí borra tus datos es la opción «Borrar datos» o «Borrar almacenamiento» de Android.
 
-### ¿Me compensa una tarjeta microSD?
-Si tu Android tiene ranura, sí: es la forma más barata de ganar espacio para fotos, vídeos y música. Elige una de clase A1 o superior para que no vaya lenta. [[amazon:tarjeta microsd 128gb a1|Ver tarjetas microSD en Amazon]]
+### ¿Cuánto espacio libre debo dejar?
+Lo ideal es mantener al menos un 10–15 % libre para que el móvil vaya fluido y pueda actualizarse.

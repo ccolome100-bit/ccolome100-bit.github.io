@@ -2,7 +2,7 @@
 title: "Cómo aprender inteligencia artificial desde cero (gratis y sin programar)"
 description: "Guía para principiantes: qué aprender primero sobre IA, herramientas gratuitas para practicar, cursos recomendados y un plan de 4 semanas para empezar a usarla de verdad."
 date: 2026-11-18
-updated: 2026-11-24
+updated: 2026-12-09
 category: ia
 emoji: 🧠
 tags: aprender ia, inteligencia artificial, cursos gratis, principiantes
@@ -67,6 +67,32 @@ Es un camino de meses o años, pero hoy la propia IA te puede ayudar mucho a apr
 ## Consejo: aprende haciendo
 
 La forma más rápida de aprender IA no es ver vídeos sobre IA, sino **usarla cada día en cosas reales**. Cada vez que algo no salga bien, pregúntate qué faltaba en tu petición y vuelve a intentarlo.
+
+## Glosario básico para no perderte
+
+| Palabra | Qué significa, en fácil |
+|---|---|
+| **Prompt** | Lo que le escribes a la IA: tu pregunta o instrucción. |
+| **Modelo** | El «cerebro» de la herramienta. ChatGPT, Gemini o Claude usan modelos distintos. |
+| **Alucinación** | Cuando la IA se inventa un dato con total seguridad. Por eso hay que comprobar lo importante. |
+| **IA generativa** | La que crea contenido nuevo: textos, imágenes, música o vídeo. |
+| **Chatbot** | Programa con el que hablas escribiendo, como ChatGPT. |
+| **Entrenamiento** | El proceso con el que la IA aprende a partir de enormes cantidades de texto e imágenes. |
+
+## Lista de comprobación: ¿lo estás aprovechando?
+
+Al terminar el mes, deberías poder marcar todo esto:
+
+- [ ] Uso la IA al menos una vez al día para algo real (un correo, una duda, un resumen).
+- [ ] Sé escribir un prompt con contexto, tarea y formato.
+- [ ] Le pido que me haga preguntas antes de responder cuando el tema es complejo.
+- [ ] Compruebo los datos importantes en otra fuente.
+- [ ] He probado al menos tres herramientas distintas.
+- [ ] Tengo guardados mis 5 prompts más útiles para reutilizarlos.
+
+## Productos que te pueden ayudar
+
+- **Libros de inteligencia artificial para principiantes:** para entender el contexto sin tecnicismos. [[amazon:libro inteligencia artificial para principiantes|Ver libros de IA en Amazon]]
 
 ## Error común que debes evitar
 

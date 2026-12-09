@@ -2,6 +2,7 @@
 title: "Cómo saber si un texto está hecho con IA (y por qué es difícil)"
 description: "Señales para reconocer textos escritos con ChatGPT u otras IA, qué detectores existen, por qué fallan a menudo y qué hacer si te acusan de usar IA sin hacerlo."
 date: 2026-11-18
+updated: 2026-12-09
 category: ia
 emoji: 🕵️
 tags: detector de ia, chatgpt, textos, estudiantes, gptzero
@@ -60,6 +61,27 @@ Por eso, muchas universidades recomiendan no sancionar a nadie **solo** por el r
 ## Consejo: usa la IA de forma transparente
 
 Si usas la IA para ayudarte (ideas, correcciones, esquemas), dilo y aprende con ella en lugar de copiar. Tienes ideas en nuestra guía de [cómo usar la IA para estudiar mejor](/usar-ia-para-estudiar/).
+
+## Para profesores y padres: qué mirar en un trabajo
+
+Antes de sospechar, compara el texto con lo que conoces de la persona:
+
+- [ ] **¿Encaja con su forma de escribir?** Un cambio brusco de vocabulario o de estilo es más revelador que cualquier detector.
+- [ ] **¿Sabe explicarlo en voz alta?** Pídele que resuma el trabajo o que justifique una frase concreta. Quien lo ha escrito suele poder hacerlo.
+- [ ] **¿Hay datos inventados?** La IA a veces cita libros, artículos o leyes que no existen. Comprueba una o dos referencias.
+- [ ] **¿Tiene borradores?** Google Docs y Word guardan el historial de versiones: un texto escrito poco a poco deja rastro.
+- [ ] **¿Responde a lo que se pedía?** Los textos de IA tienden a ser correctos pero genéricos, sin ejemplos de clase ni opiniones propias.
+
+## Usar la IA sin problemas: qué suele estar bien y qué no
+
+| Normalmente aceptable | Normalmente no aceptable |
+|---|---|
+| Pedirle ideas para empezar o un esquema | Entregar como propio un texto generado entero |
+| Que te explique un concepto que no entiendes | Inventar citas o fuentes con ayuda de la IA |
+| Revisar ortografía y claridad de tu texto | Usarla en un examen o tarea donde está prohibida |
+| Practicar con preguntas de repaso | Ocultar que la has usado cuando te lo preguntan |
+
+Cada colegio, universidad o empresa tiene sus normas: si tienes dudas, pregunta antes.
 
 ## Error común que debes evitar
 

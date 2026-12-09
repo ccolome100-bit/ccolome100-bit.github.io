@@ -3,7 +3,7 @@ title: "Qué Echo, Kindle o Fire TV comprar (o regalar en Navidad)"
 description: "Qué Echo, Kindle o Fire TV elegir para ti o para regalar en Navidad: el modelo adecuado según lo que necesitas, cuáles evitar y cómo saber si el precio es de verdad una oferta."
 date: 2026-11-24
 updated: 2026-12-01
-category: apps
+category: hogar
 emoji: 🎄
 tags: regalos navidad, amazon, kindle, echo, alexa, fire tv
 slug: black-friday-dispositivos-amazon
