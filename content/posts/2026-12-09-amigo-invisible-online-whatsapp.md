@@ -12,6 +12,10 @@ La forma más fácil de hacer el **amigo invisible a distancia** es usar una **a
 
 Te explicamos cómo hacerlo paso a paso, qué herramienta elegir y las reglas que conviene dejar claras para que nadie se lleve una decepción.
 
+![Los tres pasos del amigo invisible online: añadir participantes, sorteo automático y resultado privado](/amigo-invisible.svg)
+
+*Ilustración propia de Bitabit Guías.*
+
 ## Paso a paso para hacerlo por WhatsApp
 
 1. **Crea un grupo de WhatsApp** con todos los participantes (o usa el grupo de siempre).

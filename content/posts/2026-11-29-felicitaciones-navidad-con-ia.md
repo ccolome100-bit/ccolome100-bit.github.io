@@ -75,6 +75,8 @@ Si prefieres una felicitación en papel:
 - **Papel fotográfico brillante:** para que las felicitaciones impresas en casa queden como de tienda. [[amazon:papel fotografico brillante a6 10x15|Ver papel fotográfico en Amazon]]
 - **Tarjetas en blanco con sobre:** pega tu imagen impresa o imprímela directamente en ellas. [[amazon:tarjetas felicitacion blanco con sobre|Ver tarjetas con sobre en Amazon]]
 
+Cuando tengas tu felicitación lista, puedes [programarla en WhatsApp](/programar-mensajes-whatsapp-navidad/) para que llegue sola a medianoche.
+
 ## Error común que debes evitar
 
 Mandar la imagen tal cual sin revisarla. La IA a veces escribe mal el texto, añade dedos de más o cambia las caras. Mírala con calma antes de enviarla y, si el texto sale raro, pide la imagen sin texto y añádelo tú en Canva.

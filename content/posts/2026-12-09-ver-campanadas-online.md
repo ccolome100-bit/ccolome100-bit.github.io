@@ -12,6 +12,10 @@ Para ver las **Campanadas de Nochevieja por internet** no necesitas antena ni pa
 
 Lo único que debes tener en cuenta es que **por internet la señal llega con retraso**: entre unos segundos y casi un minuto respecto a la tele por antena. Más abajo te explicamos cómo evitar comerte las uvas a destiempo.
 
+![Esquema: las campanadas por internet suenan más tarde que en la tele por antena](/campanadas-retraso.svg)
+
+*Ilustración propia de Bitabit Guías.*
+
 ## Dónde ver cada cadena por internet
 
 | Cadena | Dónde verla en directo | ¿Hace falta cuenta? |
