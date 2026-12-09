@@ -27,7 +27,8 @@
     "movil": {"name": "Móvil", "emoji": "📱", "color": "#0ea5e9"},
     "ordenador": {"name": "Ordenador", "emoji": "💻", "color": "#10b981"},
     "seguridad": {"name": "Seguridad", "emoji": "🔒", "color": "#ef4444"},
-    "apps": {"name": "Apps y Trucos", "emoji": "⚡", "color": "#f59e0b"}
+    "apps": {"name": "Apps y Trucos", "emoji": "⚡", "color": "#f59e0b"},
+    "hogar": {"name": "Hogar y gadgets", "emoji": "🏠", "color": "#ec4899"}
   },
 
   "posts_per_page": 12
