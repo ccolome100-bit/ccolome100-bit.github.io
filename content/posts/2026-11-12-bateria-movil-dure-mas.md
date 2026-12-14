@@ -42,8 +42,9 @@ Si una app que apenas usas aparece arriba, ya tienes al culpable.
 ## El truco definitivo: el modo ahorro
 
 12. **Activa el ahorro de energía al 20-30 %.** Reduce procesos en segundo plano, efectos visuales y sincronizaciones.
-- **iPhone:** Ajustes › Batería › **Modo de bajo consumo** (puedes añadirlo al Centro de control).
-- **Android:** Ajustes › Batería › **Ahorro de batería**. Muchos móviles permiten activarlo automáticamente a un porcentaje concreto.
+
+    - **iPhone:** Ajustes › Batería › **Modo de bajo consumo** (puedes añadirlo al Centro de control).
+    - **Android:** Ajustes › Batería › **Ahorro de batería**. Muchos móviles permiten activarlo automáticamente a un porcentaje concreto.
 
 ## Cuida la batería para que dure años
 
