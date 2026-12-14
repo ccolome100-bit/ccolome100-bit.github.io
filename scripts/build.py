@@ -8,6 +8,7 @@ Uso:  python scripts/build.py
 """
 import json, re, shutil, html, math, datetime as dt
 from pathlib import Path
+from urllib.parse import quote
 from email.utils import format_datetime
 import markdown
 
@@ -40,6 +41,17 @@ def parse_post(path: Path):
     body_md = m.group(2)
     md = markdown.Markdown(extensions=["toc", "tables", "fenced_code", "sane_lists"],
                            extension_configs={"toc": {"permalink": False}})
+    # Una lista pegada a un párrafo no se reconoce: se añade la línea en blanco que falta
+    _fix, _code = [], False
+    _li = re.compile(r"^(?:[-*] |\d+\. )")
+    for _ln in body_md.split("\n"):
+        if _ln.startswith("```"):
+            _code = not _code
+        if (not _code and _li.match(_ln) and _fix and _fix[-1].strip()
+                and not _li.match(_fix[-1]) and not _fix[-1].startswith(("|", "#", " ", "<"))):
+            _fix.append("")
+        _fix.append(_ln)
+    body_md = "\n".join(_fix)
     body_html = md.convert(body_md)
     words = len(re.findall(r"\w+", body_md))
     slug = meta.get("slug") or path.stem
@@ -362,8 +374,8 @@ def build_post(p, posts):
       <p>Reviso cada guía antes de publicarla y la actualizo cuando cambian las apps, los pasos o los precios. ¿Has encontrado un error o algo que ya no funciona así? <a href="mailto:{esc(CFG['contact_email'])}">Escríbeme</a> y lo corrijo.</p></div>
     </div>
     <div class="share">Compartir:
-      <a target="_blank" rel="noopener" href="https://wa.me/?text={esc(p['title'])}%20{share_url}">WhatsApp</a>
-      <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?url={share_url}&text={esc(p['title'])}">X</a>
+      <a target="_blank" rel="noopener" href="https://wa.me/?text={quote(p['title'])}%20{share_url}">WhatsApp</a>
+      <a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?url={share_url}&text={quote(p['title'])}">X</a>
       <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={share_url}">Facebook</a>
       <a target="_blank" rel="noopener" href="https://t.me/share/url?url={share_url}">Telegram</a>
     </div>
