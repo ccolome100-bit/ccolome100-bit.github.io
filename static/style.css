@@ -152,7 +152,7 @@ a{color:var(--brand)}
 .copy{color:var(--muted);font-size:13px;margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
 
 @media (max-width:960px){
-  .post-layout{grid-template-columns:1fr}
+  .post-layout{grid-template-columns:minmax(0,1fr)}
   .sidebar{display:none}
   .featured{grid-template-columns:1fr}
   .featured .cover{min-height:220px}
@@ -189,3 +189,4 @@ a{color:var(--brand)}
     body:has(.prose)::before{content:"";position:fixed;top:0;left:0;right:0;height:3px;z-index:100;transform-origin:left;background:linear-gradient(90deg,var(--brand),var(--lilac));animation:bb-progress linear both;animation-timeline:scroll(root)}
   }
 }
+.prose{overflow-wrap:break-word}
