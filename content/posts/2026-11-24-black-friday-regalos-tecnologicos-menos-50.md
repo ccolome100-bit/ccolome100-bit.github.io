@@ -71,7 +71,8 @@ Para quien trabaja o estudia con portátil o tablet. Un buen ratón hace los dí
 
 - **Haz la lista antes.** Así evitas comprar por impulso.
 - **Compara el precio final**, no el porcentaje de descuento.
-- **Revisa la devolución:** en Amazon, la mayoría de productos comprados entre el 1 de noviembre y el 6 de enero se pueden devolver hasta el 6 de febrero, perfecto para regalos.
+- **Revisa la devolución:** en Amazon, la mayoría de productos comprados entre el 1 de noviembre y el 6 de enero se pueden devolver hasta el 6 de febrero, perfecto para regalos. Tienes los plazos de cada tienda en [hasta cuándo se pueden devolver los regalos de Navidad](/devolver-regalos-navidad-plazos/).
+- **¿Es para un adolescente?** Mira nuestras [ideas de regalos tecnológicos para adolescentes](/regalos-tecnologicos-adolescentes-reyes/).
 
 ## Productos que te pueden ayudar
 

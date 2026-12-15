@@ -60,7 +60,7 @@ Si estáis todos juntos y no queréis instalar nada, usad una web de sorteo desd
 | 20–30 € | Localizador para llaves o mochila, altavoz bluetooth pequeño, lámpara LED de escritorio |
 | 30–50 € | Fire TV Stick, auriculares inalámbricos básicos, altavoz con Alexa |
 
-Tienes muchas más ideas en nuestra guía de [regalos tecnológicos de menos de 50 €](/black-friday-regalos-tecnologicos-menos-50/).
+Si el tope es de 20 €, tienes 10 ideas detalladas en [regalos tecnológicos para el amigo invisible por menos de 20 €](/regalos-amigo-invisible-tecnologicos-20-euros/). Y muchas más en nuestra guía de [regalos tecnológicos de menos de 50 €](/black-friday-regalos-tecnologicos-menos-50/).
 
 **Consejo para el envío:** si el amigo invisible es entre personas que viven lejos, puedes comprar el regalo online y enviarlo directamente a su dirección. En Amazon, marca la opción de **regalo** al pagar para que no aparezca el precio en el albarán.
 
