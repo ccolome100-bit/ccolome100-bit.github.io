@@ -2,6 +2,7 @@
 title: "Cargador con varios USB para viajar a Estados Unidos: qué enchufe necesitas y cuál comprar"
 description: "En Estados Unidos el enchufe es tipo A/B y la corriente de 120 V. Qué cargador con varios USB llevarte desde España, qué adaptador necesitas y las mejores opciones calidad-precio de UGREEN, Anker y adaptadores universales."
 date: 2026-12-15
+updated: 2026-12-15
 category: hogar
 emoji: 🔌
 tags: viajar a estados unidos, adaptador enchufe, cargador usb, cargador varios puertos, gan, regalos navidad
@@ -11,6 +12,13 @@ slug: cargador-usb-viaje-estados-unidos
 Para cargar móvil, tablet, reloj y portátil en Estados Unidos con un solo enchufe, lo mejor es un **cargador GaN de 3 o 4 puertos** (por ejemplo, el **UGREEN Nexode de 100 W**) junto con un **adaptador de enchufe europeo a americano**. Si prefieres no llevar adaptador, el **Anker Nano universal de 100 W** trae las clavijas de Estados Unidos integradas. Y si viajas con poco, un **adaptador universal con USB-C** resuelve el viaje por menos dinero.
 
 La clave está en dos cosas: la **forma del enchufe** y el **voltaje**.
+
+## ¿Qué necesitáis vosotros? Haz el test en 30 segundos
+
+Si no tienes claro qué aparatos lleva cada uno, responde estas cuatro preguntas y te diremos exactamente qué comprar.
+
+<div id="quiz-cargador"><noscript><p>Activa JavaScript para hacer el test. Mientras tanto, tienes la tabla «Cuál elegir según tu viaje» más abajo.</p></noscript></div>
+<script src="/quiz-cargador.js" defer></script>
 
 ## Lo que tienes que saber antes de comprar
 
