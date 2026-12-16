@@ -1,18 +1,19 @@
 ---
 title: "Batería externa ligera: las mejores powerbanks pequeñas que de verdad cargan (y cuál elegir)"
-description: "Las mejores baterías externas ligeras de 2026: de 100 a 215 gramos, para el bolsillo, para iPhone sin cables o para viajar. Con un test de 4 preguntas para saber cuál te conviene y las normas para llevarlas en el avión."
+description: "Las mejores baterías externas ligeras de 2026: para el bolsillo, para iPhone sin cables, para compartir entre varios y para móviles con USB-C y Lightning. Con un test de 5 preguntas y las normas para llevarlas en el avión."
 date: 2026-12-16
+updated: 2026-12-16
 category: movil
 emoji: 🔋
 tags: powerbank, batería externa, batería portátil, powerbank ligera, magsafe, viajar, regalos navidad
 slug: powerbank-ligera
 ---
 
-Para la mayoría de personas, la mejor batería externa ligera es una de **5.000 mAh** si solo quieres llegar al final del día (pesan entre 100 y 125 gramos), o una de **10.000 mAh** si pasas días enteros fuera de casa (entre 140 y 215 gramos). Nuestras favoritas: la **Anker Nano de 5.000 mAh** para el bolsillo, la **INIU de 10.000 mAh** como mejor calidad-precio y la **Anker Nano MagGo Slim** si tienes iPhone y no quieres cables.
+Para la mayoría de personas, la mejor batería externa ligera es una de **5.000 mAh** si solo quieres llegar al final del día (pesan entre 100 y 125 gramos), o una de **10.000 mAh** si pasas días enteros fuera de casa (entre 140 y 215 gramos). Nuestras favoritas: la **Anker Nano de 5.000 mAh** para el bolsillo, la **INIU de 10.000 mAh** como mejor calidad-precio y la **Anker Nano MagGo Slim** si tienes iPhone y no quieres cables. Si la vais a compartir entre varios, o mezcláis móviles con USB-C y iPhone con Lightning, también tienes opciones con varios cables integrados.
 
-## ¿Cuál es la tuya? Haz el test en 20 segundos
+## ¿Cuál es la vuestra? Haz el test en 30 segundos
 
-Responde cuatro preguntas rápidas y te decimos qué batería comprar, cuánto pesa y por qué.
+Responde cinco preguntas rápidas (para cuántas personas es, qué conector tienen los móviles y para qué la queréis) y te decimos qué batería comprar y por qué.
 
 <div id="quiz-powerbank"><noscript><p>Activa JavaScript para hacer el test. Mientras tanto, tienes la tabla «Cuál elegir» más abajo.</p></noscript></div>
 <script src="/quiz-powerbank.js" defer></script>
@@ -22,6 +23,7 @@ Responde cuatro preguntas rápidas y te decimos qué batería comprar, cuánto p
 - **mAh no es todo.** Una batería de 10.000 mAh no da 10.000 mAh a tu móvil: parte de la energía se pierde al cargar. En la práctica, **una de 5.000 mAh da casi una carga completa** y **una de 10.000 mAh, unas dos cargas** de un móvil normal.
 - **El peso va con la capacidad.** No existe una batería de 20.000 mAh que pese 150 gramos. Lo realista: unos 100-125 g para 5.000 mAh, 140-215 g para 10.000 mAh y más de 400 g para 20.000 mAh.
 - **USB-C sí o sí.** Para entrada y salida. Y si puede ser, **carga rápida de 20 W o más**.
+- **Fíjate en el conector de los móviles.** Los Android y los **iPhone 15 o más nuevos** usan **USB-C**; los **iPhone 14 o anteriores** usan **Lightning**. Si vais a compartir batería y hay de los dos, elige una con los dos cables integrados o llevad un cable USB-C a Lightning.
 - **Magnéticas (MagSafe/Qi2):** se pegan a la espalda del iPhone (del 12 en adelante) y cargan sin cables. Son comodísimas, pero cargan más despacio y pesan algo más para la misma capacidad.
 
 ## Las mejores powerbanks ligeras
@@ -73,7 +75,18 @@ Para quien cuenta cada gramo (montaña, carreras, viajes con mochila): <a href="
 
 [[amazon:Nitecore NB10000 Gen 4|Ver la Nitecore NB10000 en Amazon]]
 
-### ¿Y si necesito más capacidad?
+### Para varias personas (y móviles con distinto conector)
+
+Si la batería es para compartir en familia o con amigos, lo importante es que **carguen varios a la vez** y que haya **cable para cada tipo de móvil**.
+
+- **Baseus EnerFill FC11 20.000 mAh 45 W (para 3 o más personas).** Lleva **dos cables USB-C integrados** y además un puerto USB-C y uno USB-A, así que <a href="https://www.chollometro.com/ofertas/baseus-fc11-powerbank-45w-20000mah-con-2-cables-usb-c-integrados-2010980" target="_blank" rel="noopener">carga cuatro aparatos a la vez; ha bajado a 32,99 € en Amazon (precio habitual 49,99 €)</a>. Al ser de 20.000 mAh, ya es para la mochila.
+- **Baseus EnerFill FC11 10.000 mAh (para dos con USB-C).** La versión pequeña, <a href="https://www.baseus.com/products/enerfill-fc11-power-bank-with-dual-usb-c-cables-10000mah-45w" target="_blank" rel="noopener">también con dos cables USB-C integrados</a>: dos personas cargan a la vez sin cables sueltos.
+- **Baseus Qpow 2 10.000 mAh (si hay iPhone con Lightning).** <a href="https://www.decathlon.co.uk/p/mp/power-bank-baseus-qpow2/83a9038b-66ef-4118-a8dd-b40146411c38/c4" target="_blank" rel="noopener">Trae un cable USB-C y otro Lightning integrados</a>, así sirve para un Android y un iPhone antiguo a la vez. Ronda los <a href="https://www.pccomponentes.com/brands/baseus/power-banks" target="_blank" rel="noopener">33 €</a>.
+
+[[amazon:Baseus EnerFill FC11 20000mAh 45W|Ver la Baseus FC11 de 20.000 mAh en Amazon]]
+[[amazon:Baseus Qpow 2 10000mAh Lightning USB-C|Ver la Baseus Qpow 2 en Amazon]]
+
+### ¿Y si solo necesito más capacidad?
 
 Si vas a pasar varios días sin enchufe o a cargar los móviles de toda la familia, hace falta una de 20.000 mAh, como la **UGREEN Nexode de 45 W**: <a href="https://www.xatakamovil.com/guias-de-compra/mejores-baterias-externas" target="_blank" rel="noopener">unos 28 €, pero supera los 460 gramos</a>. Ya no es ligera: es para la mochila.
 
@@ -88,7 +101,10 @@ Si vas a pasar varios días sin enchufe o a cargar los móviles de toda la famil
 | Carga rápida y cable integrado | Anker Nano 10.000 mAh 30 W |
 | iPhone sin cables | Anker Nano MagGo Slim |
 | Lo más ligero con 10.000 mAh | Nitecore NB10000 Gen4 |
-| Varios días o toda la familia | UGREEN 20.000 mAh (pesa más) |
+| Compartir entre dos (USB-C) | Baseus FC11 10.000 mAh |
+| Hay iPhone con Lightning y Android | Baseus Qpow 2 (cable USB-C y Lightning) |
+| Toda la familia o un grupo | Baseus FC11 20.000 mAh (4 a la vez) |
+| Varios días, al menor precio | UGREEN 20.000 mAh (pesa más) |
 
 ## Normas para llevarla en el avión
 
@@ -122,6 +138,10 @@ Unas **dos veces** un móvil normal. Depende de la batería de tu móvil y de la
 ### ¿Las magnéticas funcionan con Android?
 
 Solo si tu móvil tiene carga inalámbrica y le pones una **funda magnética**. Sin funda, no se sujetan.
+
+### ¿Puedo cargar un iPhone antiguo con una batería USB-C?
+
+Sí. Solo necesitas un **cable USB-C a Lightning** (el que viene con los iPhone recientes con Lightning sirve). O elige una batería con cable Lightning integrado.
 
 ### ¿Es un buen regalo?
 
