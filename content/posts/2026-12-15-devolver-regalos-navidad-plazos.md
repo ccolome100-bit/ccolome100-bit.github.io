@@ -2,6 +2,7 @@
 title: "Hasta cuándo se pueden devolver los regalos de Navidad 2026: plazos de Amazon, MediaMarkt, El Corte Inglés y más"
 description: "Plazos para devolver los regalos de Navidad y Reyes 2026-2027 en Amazon, MediaMarkt, El Corte Inglés, Fnac, Decathlon, Apple y PcComponentes, y qué derechos tienes por ley al comprar online o en tienda."
 date: 2026-12-15
+updated: 2026-12-18
 category: apps
 emoji: 🧾
 tags: devoluciones, regalos navidad, reyes, amazon, compras online, derechos del consumidor
@@ -60,6 +61,19 @@ Datos de las campañas de este año según <a href="https://m8d.io/devolver-rega
 4. **No apures el último día:** en enero las tiendas y las recogidas van saturadas.
 5. **Apunta las fechas.** Si has comprado en varias tiendas, una nota en el móvil con el último día de cada una te ahorra disgustos.
 
+## Si lo devuelves: ideas para cambiarlo por algo útil
+
+Si te devuelven el importe como **saldo de Amazon** (lo normal cuando el pedido se marcó como regalo), estas son las compras que menos se equivocan:
+
+- **Un Kindle,** si te gusta leer. Te ayudamos a elegir en [qué Kindle comprar](/que-kindle-comprar/).
+- **Una batería externa ligera:** se usa a diario. Mira [las mejores powerbanks ligeras](/powerbank-ligera/).
+- **Unos auriculares inalámbricos** que encajen con tu móvil: [cuáles elegir según tu móvil y presupuesto](/black-friday-auriculares-inalambricos/).
+
+[[amazon:Kindle Paperwhite|Ver el Kindle Paperwhite en Amazon]]
+[[amazon:Anker Nano power bank 10000mAh|Ver baterías externas en Amazon]]
+
+Y si todavía te quedan regalos por comprar para Reyes, en [regalos de última hora que llegan a tiempo](/regalos-ultima-hora-llegan-a-tiempo/) tienes hasta cuándo pedir.
+
 ## Error común que debes evitar
 
 Creer que «tengo 14 días desde que lo compré». En las compras online, los 14 días cuentan **desde que recibes el producto**, no desde la compra. Y en Navidad, la mayoría de tiendas grandes te dan bastante más que eso.
@@ -69,6 +83,10 @@ Creer que «tengo 14 días desde que lo compré». En las compras online, los 14
 ### ¿Puedo devolver un regalo sin ticket?
 
 Depende de la tienda. Muchas aceptan el **ticket regalo** o la búsqueda del pedido con la tarjeta con la que se pagó. Sin ningún comprobante, lo normal es que no lo acepten.
+
+### ¿Puedo cambiar el regalo por otro producto?
+
+En tienda física, muchos comercios dejan cambiarlo directamente por otro artículo con el ticket regalo. En Amazon, lo habitual es devolver el producto: si era un regalo, el importe queda como saldo para comprar otra cosa.
 
 ### ¿Me devuelven el dinero o me dan un vale?
 
